@@ -1,6 +1,6 @@
 # 🧬 ReFolDec — The Recursively Folding Codec
 
-> **ReFolDec** — the **Re**cursively **Fol**ding Co**dec** — is a bidirectional process-capture and transformation framework for folding raw thought into structured artifacts, then unfolding mature artifacts back into their source primitives, patterns, and reusable instructions.
+> **ReFolDec**, the **Re**cursively **Fol**ding Co**dec**, is a framework for writing and plot management. It folds a raw idea into a structured piece of work, then unfolds the finished piece back into the parts, patterns, and instructions you can use again.
 
 > **Disclaimer:** Personal project of Jamie Hill / OverKill Hill P³, not affiliated with any employer, the mermaid-js maintainers, Mermaid Chart, or Mermaid.ai.
 
@@ -8,9 +8,27 @@
 
 ## What it is
 
-ReFolDec is a **capture-first system** for turning thoughts, workflows, narratives, and repeated actions into structured documentation, linked diagrams, reusable agent skills, and versioned canon.
+ReFolDec is about getting from the first rough thought to a finished piece without losing what you meant, and getting back again when the piece has to change. It started in fiction. The engines I used to mature and invert prose and concepts for the Magnus Progenitor Saga became its two directions, and the [origin chain](./ARCHITECTURE.md#recursive-origin-chain) shows the steps in between.
 
-It is not a single tool. It is a **framework of planes, layers, and mechanics** that governs how living process objects are captured, matured, inverted, visualized, and made executable — by humans, machines, or both.
+Business process documentation is a form of writing too. It has people, an order of events, decisions, and an ending, and it develops content and context the way a story does. That's why one model covers both, and why ReFolDec connects to BPMN for Mermaid and the process skills.
+
+It is not a single tool. It is a **framework of planes, layers, and mechanics** for capturing an idea, maturing it, inverting it, drawing it, and making it executable by people, machines, or both.
+
+### What is here today
+
+This repository holds the rules, not a writing app: the fold contract, the semantic class registry, two worked fold loops, and a library of agent skills. The worked loops are small synthetic examples, not stories. Plot management is where ReFolDec is headed, and there are no plot tools in it yet.
+
+---
+
+## Where it sits
+
+| Project | Group | What it owns |
+|---|---|---|
+| **ReFolDec** | Writing and plot management | How an idea keeps its meaning as it moves between draft, structure, diagram, and instructions |
+| [**Telling Forward**](https://github.com/OKHP3/telling-forward), its sibling | Writing and plot management | The storytelling platform: storyworlds, scenes, branches, canon, and credit |
+| [**BPMN for Mermaid**](https://github.com/OKHP3/mermaid-diagram-bpmn) and its process skills | Diagramming and process capture | The interview, the process record, and the diagram |
+
+Telling Forward's Concept Board design draws on ReFolDec's two directions. The link is in the design documents today, not in shared code.
 
 ---
 
@@ -120,7 +138,7 @@ See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.m
 
 > ReFolDec folds raw thought into durable artifacts and unfolds mature artifacts back into reusable primitives.
 
-**Public-safe subtitle:** A bidirectional process-capture framework for turning thoughts, workflows, narratives, and agent instructions into structured, reusable artifacts.
+**Public-safe subtitle:** A writing framework for turning thoughts, stories, workflows, and agent instructions into structured, reusable artifacts.
 
 ---
 
@@ -180,6 +198,8 @@ See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.m
 
 **External**
 
+- [Telling Forward](https://github.com/OKHP3/telling-forward): the sibling storytelling platform
+- [BPMN for Mermaid](https://github.com/OKHP3/mermaid-diagram-bpmn): process capture and process diagrams
 - [OverKill Hill](https://overkillhill.com)
 
 ---
