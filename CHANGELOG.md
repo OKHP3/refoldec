@@ -21,6 +21,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Controlled synthetic four-form fold/unfold proof package with manual invariant comparison.
 - Consolidated controlled-readiness decision separating specification evidence from runtime, organ, and skill outcome claims.
 
+### Changed
+- README introduces ReFolDec as the line through all of the OKHP³ projects, traces it to the concept and prose engines (cME/cIE, pME/pIE) behind xME/xIE, names Telling Forward as its sibling, and separates what the repository holds today from where it is headed. No contract changed.
+
 ### Evidence baseline — 2026-08-22
 - Added a claim ledger, fold conformance matrix, neutral fixture, and fixture-level four-form proof.
 - Recorded controlled public readiness as approved with limits; runtime, organ conformance, and live skill uplift remain deferred.
