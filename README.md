@@ -20,6 +20,8 @@ I met that problem in writing first. While I was drafting the Magnus Progenitor 
 
 Put any kind of work where the *x* is and the two directions still hold. That's what ReFolDec names, and the [origin chain](./ARCHITECTURE.md#recursive-origin-chain) shows the steps in between. Older documents write the first two pairs as CME/CIE and PME/PIE.
 
+The method itself, with steps, examples, and prompts you can paste, is in [Maturation and Inversion](./docs/maturation-and-inversion.md).
+
 Business process documentation is a form of writing too. It has people, an order of events, decisions, and an ending, and it develops content and context the way a story does. That's why the same two directions carry over to BPMN for Mermaid and the process skills.
 
 It is not a single tool. It is a **framework of planes, layers, and mechanics** for capturing an idea, maturing it, inverting it, drawing it, and making it executable by people, machines, or both.
@@ -194,6 +196,7 @@ See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.m
 
 **Docs**
 
+- [`docs/maturation-and-inversion.md`](./docs/maturation-and-inversion.md): the framework paper, with the method, examples, and related work
 - [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.md) — Full OKHP³ ecosystem map
 - [`docs/concepts/core-loop.md`](./docs/concepts/core-loop.md) — The recursive transformation grammar explained
 - [`docs/case-studies/mermaid-visual-language-stack.md`](./docs/case-studies/mermaid-visual-language-stack.md) — Concrete case study: idea → artifact through the full stack
@@ -230,4 +233,14 @@ This is a personal project of Jamie Hill / OverKill Hill P³. It is not affiliat
 
 ## License
 
-All rights reserved. © OverKill Hill P³.
+© 2026 Jamie Hill / OverKill Hill P³. Use it, change it, and build on it.
+
+| What | License |
+|---|---|
+| The framework: the paper, contracts, registry, docs, and examples | [Creative Commons Attribution 4.0](./LICENSE) |
+| Code in `scripts/` and `tests/` | [MIT](./LICENSE-CODE) |
+| Agent skills | The license named in each skill's `SKILL.md` |
+
+Four skill packages, `architecture-decision-records`, `frontend-design`, `vercel-react-best-practices`, and `web-design-guidelines`, are outside this grant and stay under their own terms. See the [licensing review](./docs/release/2026-10-22-host-skill-licensing-review.md).
+
+To cite the framework, use [`CITATION.cff`](./CITATION.cff).

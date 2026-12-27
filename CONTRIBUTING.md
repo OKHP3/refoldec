@@ -24,6 +24,12 @@ Use GitHub Issues for:
 
 ---
 
+## License of contributions
+
+When you contribute, you agree that your work goes out under the same license as the part you're changing: Creative Commons Attribution 4.0 for the framework and its documents, MIT for code, and the license named in the skill for a skill. See the [README](./README.md#license).
+
+---
+
 ## What to contribute
 
 | Area | What's welcome |

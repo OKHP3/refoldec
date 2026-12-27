@@ -69,6 +69,9 @@ ARCHITECTURE.md                   planes, mechanics, and component roles
 README.md                         public overview and status tracker
 CONTRIBUTING.md                   contribution conventions
 CHANGELOG.md                      history and planned work
+LICENSE / LICENSE-CODE            CC BY 4.0 for written material; MIT for scripts and tests
+CITATION.cff                      how to cite the framework
+docs/maturation-and-inversion.md  framework paper: method, examples, related work
 .github/ISSUE_TEMPLATE/           issue forms
 .replit                           Replit environment metadata; no run command
 .node-version / .python-version   exact stable validation targets
