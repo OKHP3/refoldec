@@ -22,7 +22,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Consolidated controlled-readiness decision separating specification evidence from runtime, organ, and skill outcome claims.
 
 ### Changed
-- README introduces ReFolDec as writing and plot management, names Telling Forward as its sibling, and separates what the repository holds today from where it is headed. No contract changed.
+- README introduces ReFolDec as the line through all of the OKHP³ projects, traces it to the concept and prose engines (cME/cIE, pME/pIE) behind xME/xIE, names Telling Forward as its sibling, and separates what the repository holds today from where it is headed. No contract changed.
 
 ### Evidence baseline — 2026-08-22
 - Added a claim ledger, fold conformance matrix, neutral fixture, and fixture-level four-form proof.

@@ -1,6 +1,6 @@
 # 🧬 ReFolDec — The Recursively Folding Codec
 
-> **ReFolDec**, the **Re**cursively **Fol**ding Co**dec**, is a framework for writing and plot management. It folds a raw idea into a structured piece of work, then unfolds the finished piece back into the parts, patterns, and instructions you can use again.
+> **ReFolDec**, the **Re**cursively **Fol**ding Co**dec**, is the line that runs through all of my ideas. Whatever I'm working on, a story, a business process, a diagram, or an agent skill, the work moves in two directions: a raw idea matures into something finished, and the finished thing opens back up into parts you can use again.
 
 > **Disclaimer:** Personal project of Jamie Hill / OverKill Hill P³, not affiliated with any employer, the mermaid-js maintainers, Mermaid Chart, or Mermaid.ai.
 
@@ -8,9 +8,19 @@
 
 ## What it is
 
-ReFolDec is about getting from the first rough thought to a finished piece without losing what you meant, and getting back again when the piece has to change. It started in fiction. The engines I used to mature and invert prose and concepts for the Magnus Progenitor Saga became its two directions, and the [origin chain](./ARCHITECTURE.md#recursive-origin-chain) shows the steps in between.
+ReFolDec is a unifier. My projects look unrelated from the outside, a science fiction saga next to a BPMN notation next to a library of agent skills, and they all turn on the same problem: how to get from the first rough thought to a finished piece without losing what you meant, and how to get back again when the piece has to change.
 
-Business process documentation is a form of writing too. It has people, an order of events, decisions, and an ending, and it develops content and context the way a story does. That's why one model covers both, and why ReFolDec connects to BPMN for Mermaid and the process skills.
+I met that problem in writing first. While I was drafting the Magnus Progenitor Saga and its nonfiction companion, *Biases as Constants*, I built engines in pairs, one to mature the material and one to invert it. The same two moves work well outside fiction, which is how the general pair got its name:
+
+| What it works on | Maturation Engine | Inversion Engine |
+|---|---|---|
+| **Concept** | **cME** matures a loose idea into a structured concept | **cIE** turns an accepted concept inside out to make a new one |
+| **Prose** | **pME** matures rough prose, one rung at a time, into finished text | **pIE** breaks finished prose open to get raw material again |
+| **Anything** | **xME** is the general case, which ReFolDec calls the fold | **xIE** is the general case, which ReFolDec calls the unfold |
+
+Put any kind of work where the *x* is and the two directions still hold. That's what ReFolDec names, and the [origin chain](./ARCHITECTURE.md#recursive-origin-chain) shows the steps in between. Older documents write the first two pairs as CME/CIE and PME/PIE.
+
+Business process documentation is a form of writing too. It has people, an order of events, decisions, and an ending, and it develops content and context the way a story does. That's why the same two directions carry over to BPMN for Mermaid and the process skills.
 
 It is not a single tool. It is a **framework of planes, layers, and mechanics** for capturing an idea, maturing it, inverting it, drawing it, and making it executable by people, machines, or both.
 
@@ -22,9 +32,11 @@ This repository holds the rules, not a writing app: the fold contract, the seman
 
 ## Where it sits
 
+ReFolDec runs through both groups below. I work on it alongside the writing projects because that's where it came from.
+
 | Project | Group | What it owns |
 |---|---|---|
-| **ReFolDec** | Writing and plot management | How an idea keeps its meaning as it moves between draft, structure, diagram, and instructions |
+| **ReFolDec** | Runs through both, kept with writing and plot management | How an idea keeps its meaning as it moves between draft, structure, diagram, and instructions |
 | [**Telling Forward**](https://github.com/OKHP3/telling-forward), its sibling | Writing and plot management | The storytelling platform: storyworlds, scenes, branches, canon, and credit |
 | [**BPMN for Mermaid**](https://github.com/OKHP3/mermaid-diagram-bpmn) and its process skills | Diagramming and process capture | The interview, the process record, and the diagram |
 
@@ -138,7 +150,7 @@ See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.m
 
 > ReFolDec folds raw thought into durable artifacts and unfolds mature artifacts back into reusable primitives.
 
-**Public-safe subtitle:** A writing framework for turning thoughts, stories, workflows, and agent instructions into structured, reusable artifacts.
+**Public-safe subtitle:** A framework for turning thoughts, stories, workflows, and agent instructions into structured, reusable artifacts.
 
 ---
 
