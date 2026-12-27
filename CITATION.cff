@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite the paper below."
+title: "ReFolDec, the Recursively Folding Codec"
+type: software
+authors:
+  - family-names: "Hill"
+    given-names: "Jamie"
+    affiliation: "OverKill Hill P³"
+version: "0.2.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+repository-code: "https://github.com/OKHP3/refoldec"
+url: "https://overkillhill.com"
+keywords:
+  - maturation
+  - inversion
+  - xMIE
+  - ReFolDec
+  - decomposition
+  - synthesis
+  - process capture
+  - writing method
+preferred-citation:
+  type: report
+  title: "Maturation and Inversion: How to grow an idea into finished work, and how to take finished work apart again"
+  authors:
+    - family-names: "Hill"
+      given-names: "Jamie"
+  version: "1.0"
+  year: 2026
+  month: 12
+  institution:
+    name: "OverKill Hill P³"
+  url: "https://github.com/OKHP3/refoldec/blob/main/docs/maturation-and-inversion.md"
+  license: CC-BY-4.0

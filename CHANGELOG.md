@@ -13,7 +13,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - BPMN-for-Mermaid component specification
 - OverKill Hill public project page
 
+---
+
+## [0.2.0] - 2026-12-27
+
 ### Added
+- `docs/maturation-and-inversion.md`, the framework paper: where the idea came from, the particle model, the steps for maturing and inverting one level, two worked examples, two prompts, and related work.
+- `LICENSE` (Creative Commons Attribution 4.0) for the framework and its documents, `LICENSE-CODE` (MIT) for scripts and tests, and `CITATION.cff`.
 - Consistent LF checkout policy, portable generated-evidence paths, Windows-compatible skill test imports, and a Windows CI lane for the full validation gate.
 - Source-backed technology audit separating installed runtimes, declared versions, formats, optional host tools and unused application frameworks.
 - Exact Node LTS/Python stable pins, a weekly tested update-PR workflow, and dependency-free freshness regression tests.
@@ -22,6 +28,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Consolidated controlled-readiness decision separating specification evidence from runtime, organ, and skill outcome claims.
 
 ### Changed
+- The repository is no longer all rights reserved. The README's License section says what each license covers and what stays outside it.
+- Contributions come in under the license of the part they change.
 - README introduces ReFolDec as the line through all of the OKHP³ projects, traces it to the concept and prose engines (cME/cIE, pME/pIE) behind xME/xIE, names Telling Forward as its sibling, and separates what the repository holds today from where it is headed. No contract changed.
 
 ### Evidence baseline — 2026-08-22
