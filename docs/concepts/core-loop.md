@@ -2,9 +2,11 @@
 
 ## The recursive transformation grammar
 
-ReFolDec is built on a single, recursive insight: **any idea can be folded into a more structured form, and any structured artifact can be unfolded back into its source primitives — without losing semantic continuity.**
+**A rough idea can grow into finished work. A piece of that work can become the starting point for another idea.** That is the ReFolDec loop.
 
-This is the core loop.
+A writer develops a loose idea into a premise (**cME**) and works a rough draft into a finished scene (**pME**). Later, the writer takes the scene apart (**pIE**) and spots an assumption. What if the witness who seemed reliable was mistaken? Reversing that assumption gives the writer a new premise (**cIE**). The loop starts again.
+
+ReFolDec calls these two moves [maturation and inversion](../maturation-and-inversion.md). In the general case, **xME** folds the work and **xIE** unfolds it. Together they form **xMIE**. The stages below illustrate the same pattern in process capture, diagramming, and agent skills. The [fold contract](../../FOLD-CONTRACT.md) defines the legal folds and the meaning each must preserve.
 
 ---
 

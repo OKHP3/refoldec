@@ -6,11 +6,13 @@ This document describes the full design of the ReFolDec framework: its planes, l
 
 ## Core thesis
 
-MPS, BAC, xMIE/xIE, Agent Skills, BPMN-for-Mermaid, Notion capture, and GitHub canon are not disconnected projects. They are different implementations of the same operating concern:
+ReFolDec connects writing, process capture, diagramming, and agent skills across OKHP³. The challenge in each project is to develop a rough idea into finished work without losing what you meant.
 
-> Capturing a living process, maturing it into durable form, inverting it into reusable primitives, and making it executable or navigable by humans, machines, or both.
+> Maturation turns an idea into something you can use. Inversion opens the finished work back up so you can reuse its parts.
 
-This is the process of **process-capture**.
+The first two engine pairs came from writing. **cME** develops a loose idea into a concept, and **cIE** turns an accepted concept around to suggest another. **pME** develops rough prose into finished text, and **pIE** breaks that text into material for a new draft.
+
+**xME** and **xIE** generalize those two moves to any material. Together they form **xMIE**. In process capture, for example, an analyst can develop interview notes into a process description, then take that description apart to identify decisions worth reusing in a guide.
 
 ---
 

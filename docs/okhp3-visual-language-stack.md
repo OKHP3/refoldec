@@ -6,9 +6,9 @@ This document describes the ecosystem of OKHP³ projects that ReFolDec governs a
 
 ## What it is
 
-The **OKHP³ Visual Language Stack** is the set of related projects whose individual concerns — visual governance, process notation, executable agent skills, process capture, and public publishing — are unified and explained by ReFolDec theory.
+The **OKHP³ Visual Language Stack** applies ReFolDec to diagramming and process capture. Its projects cover process notation, visual design, agent skills, and publishing.
 
-ReFolDec is not one of these projects. It is the **keystone theory above them**: the recursive transformation grammar that names and governs how ideas move between planes, between representations, and between human-readable and machine-executable forms.
+An analyst can turn a process description into a diagram, then read the diagram to recover the decisions and their outcomes. Writers work in both directions too. A writer can develop a premise into a scene, then revisit the scene to find the choices that shaped it.
 
 ---
 
@@ -61,9 +61,11 @@ ReFolDec
 **Plane:** All planes  
 **Role:** Meta-theory and governing transformation grammar
 
-ReFolDec defines the recursive fold/unfold loop that all other projects operate within. It names the mechanics (xME, xIE, xMIE), the planes (Capture → Structuring → Maturation → Inversion → Executable → Visual → Version/Publish), and the principle of semantic continuity across transformations.
+ReFolDec names the two directions of work across projects. The maturation and inversion engines apply to concepts (**cME** and **cIE**) and prose (**pME** and **pIE**). The general engines **xME** and **xIE** together form **xMIE**.
 
-ReFolDec does not replace or compete with the projects below. It explains them.
+The projects below each have a role in one or more of ReFolDec's planes (Capture → Structuring → Maturation → Inversion → Executable → Visual → Version/Publish).
+
+In this stack, the [fold contract](../FOLD-CONTRACT.md) specifies what must survive a change of form. For example, if a reviewer can either approve a request or send it back, both paths must remain visible when the process moves from documentation to a diagram.
 
 ---
 
