@@ -18,9 +18,11 @@ The first two engine pairs came from writing. **cME** develops a loose idea into
 
 ## The two mechanics
 
+The words *upward* and *downward* describe how you move between levels of detail. The arrows in the headings show how meaning moves between canonical forms under the [fold contract](./FOLD-CONTRACT.md#fold-table). For example, ↓ marks the fold from `Code` to `Diagram`, and ↑ marks the unfold from `Diagram` back to `Code`.
+
 ### xME — Maturation (Fold ↓)
 
-The upward maturation mechanic. Takes raw, ephemeral, or loosely structured material and folds it into stable, structured, referenced artifacts.
+Maturation works upward from parts to a whole. A writer can combine individual scenes into a chapter, preserving the events and how they connect.
 
 **Input:** conversation, meeting notes, rough draft, mental model, transcript
 **Output:** structured Notion page, Markdown doc, schema, ledger, versioned file
@@ -33,7 +35,7 @@ The upward maturation mechanic. Takes raw, ephemeral, or loosely structured mate
 
 ### xIE — Inversion (Unfold ↑)
 
-The downward inversion/decomposition mechanic. Takes a mature artifact and unfolds it back into its constituent patterns, primitives, and reusable instructions.
+Inversion works downward from a whole to its parts. The writer can take the chapter apart to recover the scenes, the decisions that shaped them, and patterns worth reusing.
 
 **Input:** mature doc, runbook, narrative, process diagram
 **Output:** Agent Skill, SOP fragment, prompt template, diagram node, schema primitive
