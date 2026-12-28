@@ -186,5 +186,5 @@ A mode in which a diagram tool corrects invalid or deprecated syntax to conform 
 
 - [`ARCHITECTURE.md`](../ARCHITECTURE.md) — Planes, mechanics, and component roles
 - [`docs/concepts/core-loop.md`](./concepts/core-loop.md) — The recursive transformation grammar
-- [`docs/okhp3-visual-language-stack.md`](./okhp3-visual-language-stack.md) — Ecosystem map
+- [`docs/okhp3-visual-language-stack.md`](./okhp3-visual-language-stack.md): the diagramming tools, plane by plane
 - [`docs/case-studies/mermaid-visual-language-stack.md`](./case-studies/mermaid-visual-language-stack.md) — Case study
