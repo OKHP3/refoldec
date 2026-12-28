@@ -16,7 +16,7 @@ I met that problem in writing first. While I was drafting the Magnus Progenitor 
 |---|---|---|
 | **Concept** | **cME** matures a loose idea into a structured concept | **cIE** turns an accepted concept inside out to make a new one |
 | **Prose** | **pME** matures rough prose, one rung at a time, into finished text | **pIE** breaks finished prose open to get raw material again |
-| **Anything** | **xME** is the general case, which ReFolDec calls the fold | **xIE** is the general case, which ReFolDec calls the unfold |
+| **Anything** | **xME** folds raw material into finished work | **xIE** unfolds finished work into reusable parts |
 
 Put any kind of work where the *x* is and the two directions still hold. That's what ReFolDec names, and the [origin chain](./ARCHITECTURE.md#recursive-origin-chain) shows the steps in between. Older documents write the first two pairs as CME/CIE and PME/PIE.
 
@@ -51,14 +51,12 @@ Telling Forward's Concept Board design draws on ReFolDec's two directions. The l
 
 | Direction | Name | What happens |
 |---|---|---|
-| ↓ Fold | **xME** (Maturation) | Raw thought → structured artifact → durable canon |
-| ↑ Unfold | **xIE** (Inversion) | Mature artifact → source primitives → reusable instructions |
+| Fold | **xME** (Maturation) | Raw thought → structured artifact → durable canon |
+| Unfold | **xIE** (Inversion) | Mature artifact → source primitives → reusable instructions |
 
-These two mechanics together form **xMIE** — the underlying operating physics of ReFolDec.
+Together, these two engines form **xMIE**. For example, **xME folds** a set of tasks into a process description. **xIE unfolds** that description into tasks you can reuse.
 
-In the stack below, *upward* and *downward* describe levels of detail. You work upward when you combine tasks into a process and downward when you break a process into tasks.
-
-The ↓ and ↑ arrows in the table mark the direction between canonical forms in the [fold contract](./FOLD-CONTRACT.md#fold-table). For example, rendering `Code` as a `Diagram` is a fold (↓). Reconstructing equivalent `Code` from that `Diagram` is an unfold (↑).
+The [fold contract](./FOLD-CONTRACT.md#fold-table) defines how this works between canonical forms. Rendering `Code` as a `Diagram` is a fold. Reconstructing equivalent `Code` from that `Diagram` is an unfold.
 
 ### The representation boundary
 
@@ -79,8 +77,8 @@ for the crosswalk.
 ReFolDec                   ← public framework name
   Recursively Folding Codec  ← expanded meaning
   xMIE                       ← underlying maturation/inversion theory
-    xME                        ← upward maturation mechanic
-    xIE                        ← downward inversion/decomposition mechanic
+    xME                        ← folds (maturation)
+    xIE                        ← unfolds (inversion)
   Process Skills             ← executable capture workflows
   BPMN-for-Mermaid           ← visual notation component
   Notion                     ← capture plane
