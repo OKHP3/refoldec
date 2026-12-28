@@ -138,12 +138,12 @@ Different work starts at different stages of the loop. Here are the most common 
 
 | Entry point | Trigger | Direction |
 |---|---|---|
-| **Raw idea** | A conversation, observation, or mental model needs to be captured | Fold ↓ |
-| **Existing document** | A mature doc needs to be made executable or decomposed | Unfold ↑ |
-| **Diagram** | A visual process needs to be turned into a skill or runbook | Unfold ↑ |
-| **Agent instruction** | A skill needs to be explained or documented for human readers | Unfold ↑ |
-| **Reusable artifact** | A packaged skill needs to be updated or revised | Unfold ↑, then re-Fold ↓ |
-| **Broken structure** | An artifact has lost coherence and needs to be refolded from a more primitive stage | Unfold ↑, then re-Fold ↓ |
+| **Raw idea** | A conversation, observation, or mental model needs to be captured | Fold |
+| **Existing document** | A mature doc needs to be made executable or decomposed | Unfold |
+| **Diagram** | A visual process needs to be turned into a skill or runbook | Unfold |
+| **Agent instruction** | A skill needs to be explained or documented for human readers | Unfold |
+| **Reusable artifact** | A packaged skill needs to be updated or revised | Unfold, then fold again |
+| **Broken structure** | An artifact has lost coherence and needs to be refolded from a more primitive stage | Unfold, then fold again |
 
 ---
 

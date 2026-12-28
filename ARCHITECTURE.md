@@ -18,11 +18,11 @@ The first two engine pairs came from writing. **cME** develops a loose idea into
 
 ## The two mechanics
 
-The words *upward* and *downward* describe how you move between levels of detail. The arrows in the headings show how meaning moves between canonical forms under the [fold contract](./FOLD-CONTRACT.md#fold-table). For example, ↓ marks the fold from `Code` to `Diagram`, and ↑ marks the unfold from `Diagram` back to `Code`.
+The [fold contract](./FOLD-CONTRACT.md#fold-table) lists the transformations between canonical forms. A fold from `Code` to `Diagram` preserves the decisions and paths in the source. The corresponding unfold reconstructs equivalent `Code` from the diagram.
 
-### xME — Maturation (Fold ↓)
+### xME folds (maturation)
 
-Maturation works upward from parts to a whole. A writer can combine individual scenes into a chapter, preserving the events and how they connect.
+Maturation brings parts together into a whole. A writer can combine individual scenes into a chapter, preserving the events and how they connect.
 
 **Input:** conversation, meeting notes, rough draft, mental model, transcript
 **Output:** structured Notion page, Markdown doc, schema, ledger, versioned file
@@ -33,9 +33,9 @@ Maturation works upward from parts to a whole. A writer can combine individual s
 - Structuring — apply schema, frontmatter, properties
 - Editorial pass — clean, sharpen, canonize
 
-### xIE — Inversion (Unfold ↑)
+### xIE unfolds (inversion)
 
-Inversion works downward from a whole to its parts. The writer can take the chapter apart to recover the scenes, the decisions that shaped them, and patterns worth reusing.
+Inversion reveals the parts that make up a whole. The writer can take the chapter apart to recover the scenes, the decisions that shaped them, and patterns worth reusing.
 
 **Input:** mature doc, runbook, narrative, process diagram
 **Output:** Agent Skill, SOP fragment, prompt template, diagram node, schema primitive

@@ -22,8 +22,8 @@ The combined operating physics of ReFolDec. xMIE is the system — the union of 
 
 ---
 
-### xME — Maturation (Fold ↓)
-The folding direction. xME takes raw, ephemeral, or loosely structured material and folds it into stable, structured, referenced artifacts.
+### xME folds (maturation)
+xME folds raw or loosely structured material into a stable, structured artifact that others can reference.
 
 **Operations:** Expansion, synthesis, structuring, editorial pass.  
 **Movement:** Raw idea → text → structure → diagram → code → documentation → agent instruction → reusable artifact.
@@ -34,8 +34,8 @@ map to the four contract forms.
 
 ---
 
-### xIE — Inversion (Unfold ↑)
-The unfolding direction. xIE takes a mature artifact and unfolds it back into its constituent primitives, patterns, and reusable instructions.
+### xIE unfolds (inversion)
+xIE unfolds a mature artifact into its constituent primitives, patterns, and reusable instructions.
 
 **Operations:** Decomposition, primitive extraction, abstraction, packaging.  
 **Movement:** Reusable artifact → agent instruction → documentation → code → diagram → structure → text → idea.
