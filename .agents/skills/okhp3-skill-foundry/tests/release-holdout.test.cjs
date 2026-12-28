@@ -99,14 +99,15 @@ test('prepares an external fixture with only its identifier and hash', () => {
   }
 });
 
-test('refuses a fixture inside the optimizing repository', () => {
-  const directory = fs.mkdtempSync(path.join(packageDir, 'holdout-test-'));
-  const fixture = path.join(directory, 'fixture.txt');
-  const output = path.join(os.tmpdir(), `foundry-rejected-${Date.now()}.json`);
-  fs.writeFileSync(fixture, 'must be rejected');
-  try {
+test('refuses a fixture inside the optimizing repository or skill package', () => {
+  const directory = fixtureDirectory();
+  const repoRoot = path.join(directory, 'repo');
+  const output = path.join(directory, 'rejected.json');
+
+  function expectRejected(fixture) {
     const result = run([
       'prepare',
+      '--repo-root', repoRoot,
       '--fixture', fixture,
       '--fixture-id', 'inside-repo',
       '--executor-id', 'independent-executor',
@@ -114,10 +115,19 @@ test('refuses a fixture inside the optimizing repository', () => {
       '--output', output,
     ]);
     assert.notEqual(result.status, 0);
-    assert.match(result.stderr, /outside the optimizing repository/);
+    assert.match(result.stderr, /outside the optimizing repository and skill package/);
+    assert.equal(fs.existsSync(output), false);
+  }
+
+  try {
+    fs.mkdirSync(repoRoot);
+    const fixture = path.join(repoRoot, 'fixture.txt');
+    fs.writeFileSync(fixture, 'must be rejected');
+    expectRejected(fixture);
+    // Evidence tests copy the package in parallel. Use a stable file inside it.
+    expectRejected(__filename);
   } finally {
     fs.rmSync(directory, { recursive: true, force: true });
-    fs.rmSync(output, { force: true });
   }
 });
 
