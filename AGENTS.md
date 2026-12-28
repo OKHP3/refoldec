@@ -8,7 +8,7 @@ ReFolDec (Recursively Folding Codec) is a Git-backed specification and contract 
 
 Confirmed repository responsibilities:
 
-- Define ecosystem conformance rules in `ECOSYSTEM.md`.
+- Keep the one family map of related projects, and the ecosystem conformance rules, in `ECOSYSTEM.md`.
 - Define the four representations, legal folds, invariants, and round-trip criteria in `FOLD-CONTRACT.md`.
 - Maintain the color-agnostic semantic-class registry under `semantic-class-registry/`.
 - Enforce the publication boundary in `SCOPE-FIREWALL.md`.
@@ -47,6 +47,8 @@ ReFolDec is the head of a conceptual ecosystem:
 - `skillz` owns the automation/package fold.
 - `OverKill-Hill` owns the narrative/public surface.
 
+ReFolDec also runs through a second family, writing and plot management: Telling Forward, the Magnus Progenitor Saga, and Biases as Constants. These aren't organs and carry no conformance duties. The last two are private, so name them in public files without a link. The family map in `ECOSYSTEM.md` is the only copy. Other repositories link to it, so update it there and don't redraw it.
+
 The four canonical representations are `Diagram`, `Code`, `Documentation`, and `Agent-Executable`. `xME` is maturation/fold direction, `xIE` is inversion/unfold direction, and `xMIE` is the combined mechanic. Across folds, preserve semantic role, node identity, edge topology, flow relationships, and governance tags; layout, palette binding, presentation chrome, and prose style may vary.
 
 The normal information flow is:
@@ -62,7 +64,7 @@ The semantic registry is the meaning axis consumed by downstream organs. The hea
 ```text
 AGENTS.md                         canonical agent guidance
 CLAUDE.md                         pointer to AGENTS.md
-ECOSYSTEM.md                      ecosystem head and conformance rules
+ECOSYSTEM.md                      family map, ecosystem head, and conformance rules
 FOLD-CONTRACT.md                  representation and fold contract
 SCOPE-FIREWALL.md                 publication/privacy policy
 ARCHITECTURE.md                   planes, mechanics, and component roles
@@ -79,7 +81,7 @@ semantic-class-registry/          human and machine registry definitions
 scripts/validate-registry.mjs     dependency-free registry validator
 tests/registry.test.mjs           Node test suite for registry rules
 notation/README.md                BPMN-for-Mermaid notation specification
-docs/                             concepts, glossary, ecosystem map, case study, technology inventory
+docs/                             concepts, glossary, diagramming stack, case study, technology inventory
 .agents/skills/                   local SKILL.md files and optional assets/scripts
 attached_assets/                  checked-in source prompts/reference material
 ```

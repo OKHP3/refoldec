@@ -34,13 +34,14 @@ This repository holds the rules, not a writing app: the fold contract, the seman
 
 ## Where it sits
 
-ReFolDec runs through both groups below. I work on it alongside the writing projects because that's where it came from.
+ReFolDec is the theory, and two families of projects put it to use. I work on it alongside the writing projects because that's where it came from.
 
-| Project | Group | What it owns |
+| Family | Projects | What they do with the theory |
 |---|---|---|
-| **ReFolDec** | Runs through both, kept with writing and plot management | How an idea keeps its meaning as it moves between draft, structure, diagram, and instructions |
-| [**Telling Forward**](https://github.com/OKHP3/telling-forward), its sibling | Writing and plot management | The storytelling platform: storyworlds, scenes, branches, canon, and credit |
-| [**BPMN for Mermaid**](https://github.com/OKHP3/mermaid-diagram-bpmn) and its process skills | Diagramming and process capture | The interview, the process record, and the diagram |
+| **Writing and plot management** | [Telling Forward](https://github.com/OKHP3/telling-forward), the *Magnus Progenitor Saga*, and its companion *Biases as Constants* | Turn an idea into a story, and open a story back up. Biases as Constants is where the engines took shape. |
+| **Diagramming and process capture** | [BPMN for Mermaid](https://github.com/OKHP3/mermaid-diagram-bpmn), [Mermaid Theme Builder](https://github.com/OKHP3/mermaid-theme-builder), and [The First Diagram Is Usually a Liar](https://github.com/OKHP3/first-diagram-is-a-liar) | Turn a conversation about work into a process record and a clear diagram, and get back again. |
+
+The Saga and Biases as Constants are private, so they're named without a link. The [family map](./ECOSYSTEM.md#the-family-map) shows how everything connects and what each project owns. It's the only copy, and the other repositories link to it.
 
 Telling Forward's Concept Board design draws on ReFolDec's two directions. The link is in the design documents today, not in shared code.
 
@@ -125,26 +126,7 @@ See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the full design.
 
 ## The OKHP³ Visual Language Stack
 
-ReFolDec is the **keystone theory** above a set of related OKHP³ projects. Each project is a concrete expression of a ReFolDec plane — not a peer or replacement.
-
-```
-ReFolDec                         ← meta-theory and recursive transformation grammar
-  ├── skillz                     ← executable agent-skill substrate (Executable plane)
-  ├── Mermaid Theme Builder      ← visual governance, renderer profiles, style contracts (Visual plane)
-  ├── BPMN-for-Mermaid           ← process-structure and notation (Visual plane)
-  └── PathScrib-R / Flowpilot    ← lineage: early process-capture ancestors (retired)
-```
-
-| Project | Plane | Governing concern |
-|---|---|---|
-| **ReFolDec** | All planes | Meta-theory: the recursive fold/unfold transformation grammar |
-| **skillz** | Executable | Packaging reusable xIE outputs as executable agent instructions |
-| **Mermaid Theme Builder** | Visual | Visual governance: renderer profiles, palette management, semantic class contracts |
-| **BPMN-for-Mermaid** | Visual | Process-structure and Markdown-native notation |
-| **PathScrib-R / Flowpilot Scribbler** | Capture (lineage) | Early process-capture agent ancestors — not current active layers |
-| **OverKill Hill** | Version/Publish | Public narrative, portfolio, and proof surface |
-
-See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.md) for the full ecosystem map.
+The diagramming family's tools each work in one or two of ReFolDec's planes. [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.md) says which, and where one tool's job stops and the next one's starts.
 
 ---
 
@@ -189,7 +171,7 @@ See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.m
 
 **Contracts**
 
-- [`ECOSYSTEM.md`](./ECOSYSTEM.md) — Head-and-organs model, conformance rules, organ pointer table
+- [`ECOSYSTEM.md`](./ECOSYSTEM.md): the family map, the head-and-organs model, conformance rules, and the organ pointer table
 - [`FOLD-CONTRACT.md`](./FOLD-CONTRACT.md) — Canonical representations, legal folds, lossless criteria, round-trip guarantee
 - [`SCOPE-FIREWALL.md`](./SCOPE-FIREWALL.md) — Shared firewall policy and pre-publish checklist
 - [`semantic-class-registry/SEMANTIC-CLASSES.md`](./semantic-class-registry/SEMANTIC-CLASSES.md) — Semantic role definitions, palette tokens, shape grammar
@@ -197,7 +179,7 @@ See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.m
 **Docs**
 
 - [`docs/maturation-and-inversion.md`](./docs/maturation-and-inversion.md): the framework paper, with the method, examples, and related work
-- [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.md) — Full OKHP³ ecosystem map
+- [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.md): the diagramming tools, plane by plane
 - [`docs/concepts/core-loop.md`](./docs/concepts/core-loop.md) — The recursive transformation grammar explained
 - [`docs/case-studies/mermaid-visual-language-stack.md`](./docs/case-studies/mermaid-visual-language-stack.md) — Concrete case study: idea → artifact through the full stack
 - [`docs/proof/minimal-fold-loop.md`](./docs/proof/minimal-fold-loop.md) — Bounded manual proof of one public-safe four-form fold/unfold loop

@@ -8,6 +8,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+- The family map in `ECOSYSTEM.md`: one map with both families, writing and plot management beside diagramming and process capture, and a note on how ReFolDec grew out of *Biases as Constants*. Other repositories link to it.
+
+### Changed
+- README, `ARCHITECTURE.md`, and `docs/okhp3-visual-language-stack.md` point to that map and no longer draw their own.
+- BPMN for Mermaid is described as a project of its own. The old wording called it "not an independent product". No contract changed.
+
 ### Planned
 - Process Skills v1 schema
 - BPMN-for-Mermaid component specification

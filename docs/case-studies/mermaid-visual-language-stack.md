@@ -221,6 +221,6 @@ folds.
 ## Further reading
 
 - [`docs/concepts/core-loop.md`](../concepts/core-loop.md) — The full recursive transformation grammar
-- [`docs/okhp3-visual-language-stack.md`](../okhp3-visual-language-stack.md) — Ecosystem map and project roles
+- [`docs/okhp3-visual-language-stack.md`](../okhp3-visual-language-stack.md): the diagramming tools, plane by plane
 - [`docs/glossary.md`](../glossary.md) — Term definitions
 - [`ARCHITECTURE.md`](../../ARCHITECTURE.md) — Planes, mechanics, and source-of-truth rules

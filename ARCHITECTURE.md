@@ -90,7 +90,7 @@ Each skill has:
 
 **Role:** Visual notation layer for linked process documentation.
 
-BPMN-for-Mermaid extends Mermaid's native diagram types with BPMN-aware notation, making it possible to represent linked process flows in Markdown-native documentation. It is a component of ReFolDec, not an independent product.
+BPMN-for-Mermaid extends Mermaid's native diagram types with BPMN-aware notation, making it possible to represent linked process flows in Markdown-native documentation. ReFolDec uses it as the visual notation layer. It is also a project of its own, with its own repository and a published npm package.
 
 ### Notion (Capture Plane)
 
@@ -170,34 +170,9 @@ ReFolDec emerges as the named public framework
 
 ## The OKHP³ ecosystem
 
-ReFolDec is not one of the OKHP³ projects — it is the **governing theory above them**. Each related project is a concrete, plane-specific expression of ReFolDec mechanics. None of them replaces or subsumes the others.
+ReFolDec is the theory, and two families of projects put it to use: writing and plot management, and diagramming and process capture. The [family map](./ECOSYSTEM.md#the-family-map) shows every project and what it owns. No project replaces another.
 
-```
-ReFolDec                         ← meta-theory and transformation grammar (all planes)
-  ├── skillz                     ← Executable plane: reusable agent-skill substrate
-  ├── Mermaid Theme Builder      ← Visual plane: visual governance, renderer profiles, style contracts
-  ├── BPMN-for-Mermaid           ← Visual plane: process-structure and Markdown-native notation
-  ├── OverKill Hill              ← Version/Publish plane: public narrative and proof surface
-  └── PathScrib-R / Flowpilot   ← Capture plane (lineage): early process-capture ancestors
-```
-
-| Project | Plane | Governing concern | Status |
-|---|---|---|---|
-| **ReFolDec** | All planes | Meta-theory: the recursive fold/unfold transformation grammar | Active — keystone |
-| **skillz** | Executable | Packaging xIE outputs as executable, repeatable agent instructions | Active |
-| **Mermaid Theme Builder** | Visual | Visual governance: renderer profiles, palette management, semantic class contracts, diagram-output contracts | Active |
-| **BPMN-for-Mermaid** | Visual | Process-structure and notation — Markdown-native BPMN-aware diagram types | Active |
-| **OverKill Hill** | Version/Publish | Public narrative, portfolio, and proof surface for the OKHP³ stack | Active |
-| **PathScrib-R / Flowpilot Scribbler** | Capture | Early process-capture agent lineage — provenance, not current active layer | Lineage |
-
-### What each project is NOT
-
-- **Mermaid Theme Builder** is not the apex. It governs visual output contracts for one plane.
-- **BPMN-for-Mermaid** is not an independent product. It is a notation component of the Visual plane.
-- **skillz** is not a replacement for Process Skills inside ReFolDec. It is the external substrate that packages and distributes them.
-- **PathScrib-R / Flowpilot Scribbler** are not current active tools. They are acknowledged lineage artifacts that informed the Capture plane design.
-
-See [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.md) for the full ecosystem map.
+The diagramming tools, and the planes they work in, are described in [`docs/okhp3-visual-language-stack.md`](./docs/okhp3-visual-language-stack.md).
 
 ---
 

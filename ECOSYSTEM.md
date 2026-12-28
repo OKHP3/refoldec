@@ -5,9 +5,64 @@
 
 ---
 
+## The family map
+
+This is the one map of how the projects fit together. Every other repository says what it owns and links here.
+
+ReFolDec is the theory: an idea folds up into finished work, and finished work unfolds back into parts. Two families put that theory to use. One writes stories. The other captures and draws business processes, which is a form of writing too.
+
+```mermaid
+flowchart TD
+  bac["Biases as Constants<br/>where the engines took shape"]
+  rfd(["ReFolDec<br/>the theory of folding and unfolding"])
+  bac == "grew into" ==> rfd
+  subgraph writing ["Writing and plot management"]
+    mps["Magnus Progenitor Saga<br/>the story"]
+    tf["Telling Forward<br/>the storytelling platform"]
+  end
+  subgraph process ["Diagramming and process capture"]
+    bpmn["BPMN for Mermaid<br/>what a process means"]
+    mtb["Mermaid Theme Builder<br/>how a diagram looks"]
+    liar["The First Diagram Is Usually a Liar<br/>why to check a diagram"]
+  end
+  rfd -- "used to write" --> writing
+  rfd -- "used at work" --> process
+  bac -. "companion to" .-> mps
+  bpmn -- "diagram source" --> mtb
+```
+
+| Project | Family | What it owns |
+|---|---|---|
+| **ReFolDec** (this repository) | Runs through both | The theory, the shared vocabulary, the contracts, and this map |
+| **Biases as Constants** (private) | Writing and plot management | The research and working method behind the Saga, and the record of where ReFolDec began |
+| **Magnus Progenitor Saga** (private) | Writing and plot management | The story, its world, and its canon |
+| [**Telling Forward**](https://github.com/OKHP3/telling-forward) | Writing and plot management | The storytelling platform: storyworlds, scenes, branches, canon, and credit |
+| [**BPMN for Mermaid**](https://github.com/OKHP3/mermaid-diagram-bpmn) | Diagramming and process capture | The process interview, the process record, the `bpmn-beta` notation, and the process skills |
+| [**Mermaid Theme Builder**](https://github.com/OKHP3/mermaid-theme-builder) | Diagramming and process capture | How a diagram looks: themes, renderer profiles, legibility, and the general Mermaid skills |
+| [**The First Diagram Is Usually a Liar**](https://github.com/OKHP3/first-diagram-is-a-liar) | Diagramming and process capture | The argument for checking a diagram before trusting it |
+| [**skillz**](https://github.com/OKHP3/skillz) | Shared | The public catalog of agent skills. Each skill is edited in the repository that owns it |
+| [**OverKill Hill**](https://overkillhill.com) | Shared | The public front door |
+| **PathScrib-R** and **Flowpilot Scribbler** | Origins | The 2025 process-capture agents that came before BPMN for Mermaid. Kept as a record |
+
+Private projects are named here without a link.
+
+### How it began
+
+The first engine matured prose, during work on the Saga. The inversion engine came next. Both widened from prose to concepts, and then to anything that folds and unfolds. *Biases as Constants* held the research and the method while that happened, which makes it the place ReFolDec grew out of. The dated account is in [Maturation and Inversion](./docs/maturation-and-inversion.md#where-it-came-from).
+
+### Keeping the map true
+
+- A project gets a row when it gets its own repository or a public home. A new idea that starts as a folder doesn't need one.
+- When a project changes what it owns, change its row here. Don't redraw the map somewhere else.
+- A row says that a project is related. It doesn't say that it conforms to the contracts below, and the writing projects aren't asked to.
+
+---
+
 ## The head-and-organs model
 
-The OKHP³ ecosystem is organized as one body with a conceptual head and four organs. Each organ owns exactly one fold of the meaning-to-output continuum. The head owns the contracts all organs conform to.
+The family map shows what is related. This model is narrower: it covers the four organs that work under ReFolDec's contracts.
+
+These parts are organized as one body with a conceptual head and four organs. Each organ owns exactly one fold of the meaning-to-output continuum. The head owns the contracts all organs conform to.
 
 ```
 ReFolDec (Head)

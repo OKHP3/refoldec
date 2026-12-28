@@ -1,6 +1,6 @@
 # The OKHP³ Visual Language Stack
 
-This document describes the ecosystem of OKHP³ projects that ReFolDec governs as a meta-theory.
+This document covers the diagramming and process capture family in detail: which plane each tool works in, and where one tool's job stops and the next one's starts. For every project, the writing family included, see the [family map](../ECOSYSTEM.md#the-family-map).
 
 ---
 
@@ -25,32 +25,15 @@ authorize direct folds that the contract defers.
 
 ## The stack
 
-```
-ReFolDec
-  The Recursively Folding Codec
-  Meta-theory and recursive transformation grammar
-  ─────────────────────────────────────────────────────────
-  │
-  ├── skillz
-  │     Executable agent-skill substrate
-  │     Executable plane
-  │
-  ├── Mermaid Theme Builder
-  │     Visual governance: renderer profiles, palettes, semantic style contracts
-  │     Visual plane
-  │
-  ├── BPMN-for-Mermaid
-  │     Process-structure and Markdown-native notation
-  │     Visual plane
-  │
-  ├── OverKill Hill
-  │     Public narrative, portfolio, and proof surface
-  │     Version/Publish plane
-  │
-  └── PathScrib-R / Flowpilot Scribbler
-        Early process-capture agent lineage
-        Capture plane (lineage — not current active layer)
-```
+The family map draws these projects once, in [`ECOSYSTEM.md`](../ECOSYSTEM.md#the-family-map). The planes are:
+
+| Plane | Project |
+|---|---|
+| All planes | ReFolDec |
+| Executable | skillz |
+| Visual | Mermaid Theme Builder, BPMN-for-Mermaid |
+| Version/Publish | OverKill Hill |
+| Capture (lineage) | PathScrib-R / Flowpilot Scribbler |
 
 ---
 
@@ -132,13 +115,14 @@ PathScrib-R and its Flowpilot Scribbler lineage were earlier approaches to proce
 - It is not a single application with plug-in components.
 - It is not finished. Each project is at a different maturity level.
 - Mermaid Theme Builder is not the apex of the stack. It governs one concern within one plane.
-- BPMN-for-Mermaid is not an independent product. It is a notation component.
+- BPMN-for-Mermaid is not only a component of ReFolDec. It fills the notation role here, and it is also a published npm package with its own releases.
 - skillz is not a replacement for ReFolDec. It is the executable delivery layer for one of ReFolDec's planes.
 
 ---
 
 ## Further reading
 
+- [`ECOSYSTEM.md`](../ECOSYSTEM.md#the-family-map): the family map
 - [`ARCHITECTURE.md`](../ARCHITECTURE.md) — Full ReFolDec planes, mechanics, and source-of-truth rules
 - [`docs/concepts/core-loop.md`](./concepts/core-loop.md) — The recursive transformation grammar
 - [`docs/case-studies/mermaid-visual-language-stack.md`](./case-studies/mermaid-visual-language-stack.md) — Concrete walkthrough: idea → artifact through the full stack
