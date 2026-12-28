@@ -15,7 +15,7 @@ Confirmed repository responsibilities:
 - Explain the architecture and case studies in Markdown documentation.
 - Carry a small set of checked-in Process Skills under `.agents/skills/`.
 
-Mission, confirmed by the contracts and README: provide the shared specification head for the OKHP³ organs. The longer-term vision, inferred from the contracts, is a lossless, recursively foldable process-capture model; the programmatic codec runtime is explicitly deferred.
+ReFolDec's mission is to explain how ideas mature into finished work and how that work yields reusable parts across OKHP³ projects. The [README](./README.md) describes the maturation and inversion engines for concepts (`cME` and `cIE`), prose (`pME` and `pIE`), and the general case (`xME` and `xIE`). This repository defines the shared contracts for the OKHP³ organs. The codec runtime remains deferred, and the repository has no plot management tools.
 
 Current status:
 

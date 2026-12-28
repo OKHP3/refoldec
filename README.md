@@ -56,6 +56,10 @@ Telling Forward's Concept Board design draws on ReFolDec's two directions. The l
 
 These two mechanics together form **xMIE** — the underlying operating physics of ReFolDec.
 
+In the stack below, *upward* and *downward* describe levels of detail. You work upward when you combine tasks into a process and downward when you break a process into tasks.
+
+The ↓ and ↑ arrows in the table mark the direction between canonical forms in the [fold contract](./FOLD-CONTRACT.md#fold-table). For example, rendering `Code` as a `Diagram` is a fold (↓). Reconstructing equivalent `Code` from that `Diagram` is an unfold (↑).
+
 ### The representation boundary
 
 The codec has exactly four canonical forms: `Diagram`, `Code`,

@@ -6,19 +6,23 @@ This document describes the full design of the ReFolDec framework: its planes, l
 
 ## Core thesis
 
-MPS, BAC, xMIE/xIE, Agent Skills, BPMN-for-Mermaid, Notion capture, and GitHub canon are not disconnected projects. They are different implementations of the same operating concern:
+ReFolDec connects writing, process capture, diagramming, and agent skills across OKHP³. The challenge in each project is to develop a rough idea into finished work without losing what you meant.
 
-> Capturing a living process, maturing it into durable form, inverting it into reusable primitives, and making it executable or navigable by humans, machines, or both.
+> Maturation turns an idea into something you can use. Inversion opens the finished work back up so you can reuse its parts.
 
-This is the process of **process-capture**.
+The first two engine pairs came from writing. **cME** develops a loose idea into a concept, and **cIE** turns an accepted concept around to suggest another. **pME** develops rough prose into finished text, and **pIE** breaks that text into material for a new draft.
+
+**xME** and **xIE** generalize those two moves to any material. Together they form **xMIE**. In process capture, for example, an analyst can develop interview notes into a process description, then take that description apart to identify decisions worth reusing in a guide.
 
 ---
 
 ## The two mechanics
 
+The words *upward* and *downward* describe how you move between levels of detail. The arrows in the headings show how meaning moves between canonical forms under the [fold contract](./FOLD-CONTRACT.md#fold-table). For example, ↓ marks the fold from `Code` to `Diagram`, and ↑ marks the unfold from `Diagram` back to `Code`.
+
 ### xME — Maturation (Fold ↓)
 
-The upward maturation mechanic. Takes raw, ephemeral, or loosely structured material and folds it into stable, structured, referenced artifacts.
+Maturation works upward from parts to a whole. A writer can combine individual scenes into a chapter, preserving the events and how they connect.
 
 **Input:** conversation, meeting notes, rough draft, mental model, transcript
 **Output:** structured Notion page, Markdown doc, schema, ledger, versioned file
@@ -31,7 +35,7 @@ The upward maturation mechanic. Takes raw, ephemeral, or loosely structured mate
 
 ### xIE — Inversion (Unfold ↑)
 
-The downward inversion/decomposition mechanic. Takes a mature artifact and unfolds it back into its constituent patterns, primitives, and reusable instructions.
+Inversion works downward from a whole to its parts. The writer can take the chapter apart to recover the scenes, the decisions that shaped them, and patterns worth reusing.
 
 **Input:** mature doc, runbook, narrative, process diagram
 **Output:** Agent Skill, SOP fragment, prompt template, diagram node, schema primitive
