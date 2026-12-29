@@ -20,6 +20,8 @@ The first two engine pairs came from writing. **cME** develops a loose idea into
 
 The [fold contract](./FOLD-CONTRACT.md#fold-table) lists the transformations between canonical forms. A fold from `Code` to `Diagram` preserves the decisions and paths in the source. The corresponding unfold reconstructs equivalent `Code` from the diagram.
 
+> *Upward* (parts to whole) and *downward* (whole to parts) describe levels of detail. The arrows in the fold table (↓ and ↑) show how meaning moves between the four canonical forms.
+
 ### xME folds (maturation)
 
 Maturation brings parts together into a whole. A writer can combine individual scenes into a chapter, preserving the events and how they connect.
