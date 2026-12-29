@@ -18,41 +18,31 @@ Supersedes `Capture FoundRy` as the public framework name. (Capture FoundRy rema
 ---
 
 ### xMIE
-The combined operating physics of ReFolDec. xMIE is the system — the union of xME (Maturation) and xIE (Inversion). Any artifact in the ReFolDec system is always at some position on the xMIE continuum.
+xMIE combines maturation (xME) and inversion (xIE). The [core loop](./concepts/core-loop.md#the-eight-stage-loop) shows how work can move through capture, transformation, and reuse. The [fold table](../FOLD-CONTRACT.md#fold-table) assigns a direction to each legal transformation between canonical forms.
 
 ---
 
 ### xME folds (maturation)
-xME folds raw or loosely structured material into a stable, structured artifact that others can reference.
+xME develops raw material into a finished work. The fold table marks this direction with ↓.
 
-**Operations:** Expansion, synthesis, structuring, editorial pass.  
-**Movement:** Raw idea → text → structure → diagram → code → documentation → agent instruction → reusable artifact.
-
-The movement line is the explanatory capture loop, not a list of canonical
-representations. Only `diagram`, `code`, `documentation`, and `agent instruction`
-map to the four contract forms.
+An analyst turns a process narrative into source notation (`Documentation → Code`, F01), then renders the source as a drawing (`Code → Diagram`, F03). Both steps are folds.
 
 ---
 
 ### xIE unfolds (inversion)
-xIE unfolds a mature artifact into its constituent primitives, patterns, and reusable instructions.
+xIE recovers parts and patterns from a finished work. The fold table marks this direction with ↑.
 
-**Operations:** Decomposition, primitive extraction, abstraction, packaging.  
-**Movement:** Reusable artifact → agent instruction → documentation → code → diagram → structure → text → idea.
-
-The movement line is likewise explanatory. `reusable artifact`, `structure`,
-`text`, and `idea` are packaging or capture states, not additional canonical
-forms.
+The analyst reconstructs equivalent source from the drawing (`Diagram → Code`, F04), then explains the source in prose (`Code → Documentation`, F02). Both steps are unfolds.
 
 ---
 
 ### Fold
-The act of moving an artifact toward greater structure, durability, and addressability. Synonymous with xME / Maturation direction.
+A transformation in the xME direction between two canonical forms. A fold must preserve semantic roles, node identity, directed edges, flow relationships, and governance tags.
 
 ---
 
 ### Unfold
-The act of moving an artifact toward its source primitives, patterns, and executable instructions. Synonymous with xIE / Inversion direction.
+The inverse of a fold, in the xIE direction. An unfold reconstructs the source form with the same [invariants](../FOLD-CONTRACT.md#3-lossless-criteria). Wording and layout may change.
 
 ---
 
@@ -89,9 +79,9 @@ fifth canonical representation. A packaged `SKILL.md` remains the
 
 ### Canonical representation
 
-One of exactly four forms defined by `FOLD-CONTRACT.md`: `Diagram`, `Code`,
-`Documentation`, or `Agent-Executable`. Explanatory capture states and
-packaging boundaries do not add canonical representations.
+The [contract](../FOLD-CONTRACT.md#1-canonical-representations) defines four forms. `Diagram` is the rendered visual, `Code` is the source notation, `Documentation` is the narrative, and `Agent-Executable` contains instructions an agent can follow.
+
+In the core loop, `idea`, `text`, and `structure` describe capture and `reusable artifact` describes packaging. The [transition mapping](./concepts/core-loop.md#transition-mapping) shows where the contract applies.
 
 ---
 
