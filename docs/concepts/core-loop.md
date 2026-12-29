@@ -21,10 +21,12 @@ idea
           ⇄ documentation
             ⇄ agent instruction
               ⇄ reusable artifact
-                ⇄ idea  (loop closes — or opens a new fold)
+                ⇄ idea  (the package can seed another cycle)
 ```
 
-Each stage is a valid entry point. Each stage can move in either direction. The loop is not a pipeline — it is a grammar.
+The loop shows where work can enter, leave, or begin again. The links show
+possible paths through capture and reuse. The fold contract governs the
+direction of each transformation between canonical forms.
 
 ---
 
@@ -32,35 +34,31 @@ Each stage is a valid entry point. Each stage can move in either direction. The 
 
 ### Folding (xME — Maturation)
 
-Folding moves an artifact **toward greater structure, durability, and addressability**.
+In writing and process capture, maturation can develop parts into a complete
+work. For canonical forms, the [fold table](../../FOLD-CONTRACT.md#fold-table)
+marks xME directions with ↓. The examples cover all five directions.
 
-At each stage, folding means:
-
-| From | Fold toward | What happens |
+| From | To | What happens |
 |---|---|---|
-| Raw idea | Text | Thought is captured as prose — imprecise but present |
-| Text | Structure | Prose is given schema: headers, properties, frontmatter, lists |
-| Structure | Diagram | Relationships become visual — flows, nodes, connections |
-| Diagram | Code | Visual logic becomes machine-readable — Mermaid DSL, BPMN notation |
-| Code | Documentation | Code is given narrative context — explanations, usage guides, references |
-| Documentation | Agent instruction | Narrative becomes executable — steps, triggers, conditions, outputs |
-| Agent instruction | Reusable artifact | The instruction is packaged, versioned, and made reproducible |
+| `Documentation` | `Code` | Explicit process steps and relationships become nodes and edges in source notation. |
+| `Code` | `Diagram` | Source notation renders as a visual that exposes the same process structure. |
+| `Code` | `Agent-Executable` | A source process with explicit triggers, inputs, outputs, branches, and failure paths becomes executable instructions. |
+| `Documentation` | `Agent-Executable` | A process narrative's explicit steps, triggers, and failure paths become executable instructions. |
+| `Documentation` | `Diagram` | A process narrative with explicit elements and relationships becomes a traceable visual. |
 
 ### Unfolding (xIE — Inversion)
 
-Unfolding moves an artifact **toward its constituent primitives, patterns, and reusable components**.
+In writing and process capture, inversion can recover parts and patterns from a
+finished work. The fold table marks xIE directions with ↑. Each example
+reverses a fold above.
 
-At each stage, unfolding means:
-
-| From | Unfold toward | What happens |
+| From | To | What happens |
 |---|---|---|
-| Reusable artifact | Agent instruction | The package is opened — its steps and conditions extracted |
-| Agent instruction | Documentation | Instructions become explanatory prose — rationale and context surface |
-| Documentation | Code | Narrative is reduced to its executable logic |
-| Code | Diagram | Logic becomes a visual map — flow, branching, relationships |
-| Diagram | Structure | Visual relationships become addressable schema |
-| Structure | Text | Schema becomes readable prose again |
-| Text | Idea | Prose is distilled to its core insight or primitive concept |
+| `Code` | `Documentation` | The source's nodes, relationships, and branches are explained in prose. |
+| `Diagram` | `Code` | Readable visual elements and relationships are reconstructed as equivalent source. |
+| `Agent-Executable` | `Code` | The instructions' sequence, triggers, inputs, outputs, branches, and failure paths are reconstructed in source notation. |
+| `Agent-Executable` | `Documentation` | The instructions are explained in prose that preserves their executable commitments. |
+| `Diagram` | `Documentation` | The visual's traceable relationships and decisions are narrated in prose. |
 
 ---
 
@@ -99,11 +97,11 @@ mistake an explanatory bridge for an undeclared fold:
 | `idea ⇄ text` | Explanatory capture/refinement; no contract fold |
 | `text ⇄ structure` | Explanatory structuring; no contract fold |
 | `structure ⇄ diagram` | Explanatory bridge. When the structured narrative is contract-shaped it is `Documentation`, so the legal folds are `Documentation ⇄ Diagram` (F09/F10), not `Structure ⇄ Diagram` |
-| `diagram ⇄ code` | Legal `Diagram ⇄ Code` folds (F03/F04) |
-| `code ⇄ documentation` | Legal `Code ⇄ Documentation` folds (F01/F02) |
+| `diagram ⇄ code` | Legal `Diagram → Code` unfold (F04) and `Code → Diagram` fold (F03) |
+| `code ⇄ documentation` | Legal `Code → Documentation` unfold (F02) and `Documentation → Code` fold (F01) |
 | `documentation ⇄ agent instruction` | Legal `Documentation ⇄ Agent-Executable` folds (F07/F08) |
 | `agent instruction ⇄ reusable artifact` | Explanatory packaging/versioning boundary; the packaged content remains `Agent-Executable` |
-| `reusable artifact ⇄ idea` | Explanatory loop re-entry; a new fold starts from captured material rather than a direct contract fold |
+| `reusable artifact ⇄ idea` | Explanatory loop re-entry. A package can supply material for a new idea. |
 
 The loop therefore does not authorize a direct `Diagram ⇄
 Agent-Executable` shortcut. Those directions remain deferred and must use the
@@ -113,22 +111,21 @@ contracted `Code` intermediate, with `DEFERRED_FOLD` on an attempted shortcut.
 
 ## Why the loop is recursive, not linear
 
-A linear pipeline has a start and an end. The ReFolDec loop has **neither**.
+The starting point depends on what is available and what the work needs next.
 
-- Any stage can be the entry point. A process captured as a diagram never passed through prose first. A skill extracted from a codebase never had a structured note. The loop meets artifacts where they are.
-- Any stage can be the exit point. Not every fold completes all eight stages. A structured note that becomes a diagram and stops there is a valid, partial fold.
-- The loop closes but does not terminate. When a reusable artifact re-enters the capture plane — because a process changed, because context was updated, because a new use case emerged — a new fold begins. The artifact becomes raw material again.
-- Transformations preserve semantic content. Moving a process from prose to diagram to agent instruction does not destroy meaning — it translates it. A skilled reader can trace the idea through every form it has taken.
+- An analyst can start from a process drawing or recover steps for a skill from an existing codebase.
+- Work can stop at any stage. A structured note can become `Documentation`, fold into a `Diagram`, and stop there.
+- A reusable artifact can provide raw material for another cycle when a process changes or a new use case emerges.
 
 ---
 
 ## What "semantic continuity" means
 
-Semantic continuity is the property that makes recursion safe: **the core meaning of an artifact is preserved across every transformation**.
-
-This does not mean the artifact looks the same in every form. A process diagram and its `SKILL.md` equivalent look nothing alike. But they describe the same process, make the same logical commitments, and can be refolded into each other without loss of meaning.
-
-When semantic continuity breaks — when a transformation loses information, introduces ambiguity, or produces an artifact that cannot be traced back to its source — the fold is defective.
+A lossless fold preserves semantic roles, node identity, directed edge
+topology, flow relationships, and governance tags. Layout and prose style may
+vary. A round trip succeeds when the inverse reconstructs a form with the same
+invariants as the source. Missing or ambiguous invariant data can prevent
+the reconstruction.
 
 ---
 
@@ -138,12 +135,12 @@ Different work starts at different stages of the loop. Here are the most common 
 
 | Entry point | Trigger | Direction |
 |---|---|---|
-| **Raw idea** | A conversation, observation, or mental model needs to be captured | Fold |
-| **Existing document** | A mature doc needs to be made executable or decomposed | Unfold |
-| **Diagram** | A visual process needs to be turned into a skill or runbook | Unfold |
+| **Raw idea** | A conversation, observation, or mental model needs to be captured | Capture as text |
+| **Existing document** | A process narrative needs to become executable | Fold from `Documentation` to `Agent-Executable` (F07) |
+| **Diagram** | A visual process needs to become a skill or runbook | Unfold to `Code` (F04), then fold to `Agent-Executable` (F05) |
 | **Agent instruction** | A skill needs to be explained or documented for human readers | Unfold |
-| **Reusable artifact** | A packaged skill needs to be updated or revised | Unfold, then fold again |
-| **Broken structure** | An artifact has lost coherence and needs to be refolded from a more primitive stage | Unfold, then fold again |
+| **Reusable artifact** | A packaged skill needs to be updated or revised | Open the package to recover its agent instruction |
+| **Broken structure** | An artifact needs to be rebuilt from its underlying parts | Recover the parts, then develop them again |
 
 ---
 
