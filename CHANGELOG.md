@@ -8,17 +8,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Planned
+- Process Skills v1 schema
+- BPMN-for-Mermaid component specification
+- OverKill Hill public project page
+
+---
+
+## [0.3.0] - 2026-12-28
+
 ### Added
+- Version 2.0 of `docs/maturation-and-inversion.md`, about twice as long as 1.0. It adds the research project the method came from, what memory and the dated records each say about when it began, the research on the eye, the brain, and neutron stars, what real protein folding teaches, a fourth reason to invert, a third worked example, a prompt that checks a round trip, what the method means for writers, process owners, and people using AI, and five tests that could count against it.
 - The family map in `ECOSYSTEM.md`: one map with both families, writing and plot management beside diagramming and process capture, and a note on how ReFolDec grew out of *Biases as Constants*. Other repositories link to it.
 
 ### Changed
 - README, `ARCHITECTURE.md`, and `docs/okhp3-visual-language-stack.md` point to that map and no longer draw their own.
 - BPMN for Mermaid is described as a project of its own. The old wording called it "not an independent product". No contract changed.
-
-### Planned
-- Process Skills v1 schema
-- BPMN-for-Mermaid component specification
-- OverKill Hill public project page
 
 ---
 
