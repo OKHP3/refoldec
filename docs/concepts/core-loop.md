@@ -24,9 +24,15 @@ idea
                 ⇄ idea  (the package can seed another cycle)
 ```
 
-The loop shows where work can enter, leave, or begin again. The links show
-possible paths through capture and reuse. The fold contract governs the
-direction of each transformation between canonical forms.
+The loop shows where work can enter, leave, or begin again. Read ⇄ as a
+choice of paths. To tell a fold from an unfold, look up the source and
+destination in the [fold table](../../FOLD-CONTRACT.md#fold-table).
+
+For example, a reviewer starts with a diagram that shows separate approval
+and rejection paths. Reconstructing the source from the drawing is an unfold
+(`Diagram → Code`, F04). Explaining that source in prose is another unfold
+(`Code → Documentation`, F02). If the explanation leaves out the rejection
+path, the reader can no longer reconstruct the original decision.
 
 ---
 
@@ -89,17 +95,16 @@ new canonical representation.
 
 ### Transition mapping
 
-Each loop transition is classified below so that an implementation does not
-mistake an explanatory bridge for an undeclared fold:
+The IDs below refer to the [conformance matrix](../conformance/fold-conformance-matrix.md).
 
 | Loop transition | Mapping |
 |---|---|
 | `idea ⇄ text` | Explanatory capture/refinement; no contract fold |
 | `text ⇄ structure` | Explanatory structuring; no contract fold |
-| `structure ⇄ diagram` | Explanatory bridge. When the structured narrative is contract-shaped it is `Documentation`, so the legal folds are `Documentation ⇄ Diagram` (F09/F10), not `Structure ⇄ Diagram` |
-| `diagram ⇄ code` | Legal `Diagram → Code` unfold (F04) and `Code → Diagram` fold (F03) |
-| `code ⇄ documentation` | Legal `Code → Documentation` unfold (F02) and `Documentation → Code` fold (F01) |
-| `documentation ⇄ agent instruction` | Legal `Documentation ⇄ Agent-Executable` folds (F07/F08) |
+| `structure ⇄ diagram` | Once a structured narrative meets the requirements for `Documentation`, `Documentation → Diagram` is a fold (F09) and `Diagram → Documentation` is an unfold (F10). |
+| `diagram ⇄ code` | `Diagram → Code` is an unfold (F04) and `Code → Diagram` is a fold (F03). |
+| `code ⇄ documentation` | `Code → Documentation` is an unfold (F02) and `Documentation → Code` is a fold (F01). |
+| `documentation ⇄ agent instruction` | `Documentation → Agent-Executable` is a fold (F07) and `Agent-Executable → Documentation` is an unfold (F08). |
 | `agent instruction ⇄ reusable artifact` | Explanatory packaging/versioning boundary; the packaged content remains `Agent-Executable` |
 | `reusable artifact ⇄ idea` | Explanatory loop re-entry. A package can supply material for a new idea. |
 
@@ -138,7 +143,7 @@ Different work starts at different stages of the loop. Here are the most common 
 | **Raw idea** | A conversation, observation, or mental model needs to be captured | Capture as text |
 | **Existing document** | A process narrative needs to become executable | Fold from `Documentation` to `Agent-Executable` (F07) |
 | **Diagram** | A visual process needs to become a skill or runbook | Unfold to `Code` (F04), then fold to `Agent-Executable` (F05) |
-| **Agent instruction** | A skill needs to be explained or documented for human readers | Unfold |
+| **Agent instruction** | A skill needs to be explained for human readers | Unfold from `Agent-Executable` to `Documentation` (F08) |
 | **Reusable artifact** | A packaged skill needs to be updated or revised | Open the package to recover its agent instruction |
 | **Broken structure** | An artifact needs to be rebuilt from its underlying parts | Recover the parts, then develop them again |
 
