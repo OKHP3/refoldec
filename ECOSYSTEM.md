@@ -37,7 +37,7 @@ flowchart TD
 | **Biases as Constants** (private) | Writing and plot management | The research and working method behind the Saga, and the record of where ReFolDec began |
 | **Magnus Progenitor Saga** (private) | Writing and plot management | The story, its world, and its canon |
 | [**Telling Forward**](https://github.com/OKHP3/telling-forward) | Writing and plot management | The storytelling platform: storyworlds, scenes, branches, canon, and credit |
-| [**BPMN for Mermaid**](https://github.com/OKHP3/mermaid-diagram-bpmn) | Diagramming and process capture | The process interview, the process record, the `bpmn-beta` notation, and the process skills |
+| [**BPMN for Mermaid**](https://github.com/OKHP3/mermaid-diagram-bpmn) | Diagramming and process capture | The process interview, the process record, the `process-map` notation (`bpmn-beta` before version 0.4.0), and the process skills |
 | [**Mermaid Theme Builder**](https://github.com/OKHP3/mermaid-theme-builder) | Diagramming and process capture | How a diagram looks: themes, renderer profiles, legibility, and the general Mermaid skills |
 | [**The First Diagram Is Usually a Liar**](https://github.com/OKHP3/first-diagram-is-a-liar) | Diagramming and process capture | The argument for checking a diagram before trusting it |
 | [**skillz**](https://github.com/OKHP3/skillz) | Shared | The public catalog of agent skills. Each skill is edited in the repository that owns it |
