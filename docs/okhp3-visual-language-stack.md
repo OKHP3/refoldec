@@ -88,7 +88,7 @@ BPMN-for-Mermaid extends Mermaid's native diagram types with BPMN-aware notation
 
 Its repository also owns what happens before there is anything to draw: the interview, the process record, and the process skills.
 
-**Relationship to ReFolDec:** BPMN-for-Mermaid is a component of ReFolDec's Visual plane. It provides the notation layer that Mermaid Theme Builder then governs visually. Neither replaces the other — they operate at different concerns within the same plane.
+**Relationship to ReFolDec:** BPMN-for-Mermaid is a component of ReFolDec's Visual plane. It provides the notation, and a `process-map` diagram takes its colors from the Mermaid theme of the page it's on. Mermaid Theme Builder recognizes such a diagram and leaves its text alone. Neither replaces the other, because they handle different concerns within the same plane.
 
 ---
 
