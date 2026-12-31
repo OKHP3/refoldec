@@ -155,7 +155,7 @@ The diagramming family's tools each work in one or two of ReFolDec's planes. [`d
 | Architecture doc | ✅ In repo |
 | Notion hub | ⚠️ Declared in project docs — external status not verified in this review |
 | Process Skills v1 | 🔄 In progress |
-| BPMN-for-Mermaid component | 🔄 In progress |
+| BPMN-for-Mermaid component | ✅ Published in [its own repository](https://github.com/OKHP3/mermaid-diagram-bpmn), and on npm since 0.1.0. Still before 1.0 |
 | OverKill Hill project page | 📋 Planned |
 | Public proof-of-concept | ✅ Two controlled synthetic fold loops, manually demonstrated — [`docs/proof/minimal-fold-loop.md`](./docs/proof/minimal-fold-loop.md) |
 | Fixture-level fold proof | ✅ Analytical, repeated on a distinct graph shape — [`docs/proof/minimal-fold-loop.md`](./docs/proof/minimal-fold-loop.md) |

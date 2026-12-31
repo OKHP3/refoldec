@@ -33,6 +33,7 @@ The family map draws these projects once, in [`ECOSYSTEM.md`](../ECOSYSTEM.md#th
 | Executable | skillz |
 | Visual | Mermaid Theme Builder, BPMN-for-Mermaid |
 | Version/Publish | OverKill Hill |
+| Capture and Structuring | The process interview, process record, and process skills in BPMN-for-Mermaid |
 | Capture (lineage) | PathScrib-R / Flowpilot Scribbler |
 
 ---
@@ -80,12 +81,14 @@ The governance-profile pattern that Mermaid Theme Builder implements was proven 
 
 ### BPMN-for-Mermaid
 
-**Plane:** Visual  
-**Role:** Process-structure and Markdown-native notation
+**Plane:** Visual, with Capture and Structuring through its process skills  
+**Role:** Process capture, process structure, and Markdown-native notation
 
-BPMN-for-Mermaid extends Mermaid's native diagram types with BPMN-aware notation, making it possible to represent linked process flows in plain Markdown documents. It handles the *structure* of process diagrams — swim lanes, events, gateways, task nodes, flows — not the visual styling of them.
+BPMN-for-Mermaid extends Mermaid's native diagram types with BPMN-aware notation, making it possible to represent linked process flows in plain Markdown documents. It handles the *structure* of process diagrams — swim lanes, events, gateways, task nodes, flows — not the visual styling of them. A diagram starts with the word `process-map`.
 
-**Relationship to ReFolDec:** BPMN-for-Mermaid is a component of ReFolDec's Visual plane. It provides the notation layer that Mermaid Theme Builder then governs visually. Neither replaces the other — they operate at different concerns within the same plane.
+Its repository also owns what happens before there is anything to draw: the interview, the process record, and the process skills.
+
+**Relationship to ReFolDec:** BPMN-for-Mermaid is a component of ReFolDec's Visual plane. It provides the notation, and a `process-map` diagram takes its colors from the Mermaid theme of the page it's on. Mermaid Theme Builder recognizes such a diagram and leaves its text alone. Neither replaces the other, because they handle different concerns within the same plane.
 
 ---
 
@@ -107,7 +110,7 @@ OverKill Hill ([overkillhill.com](https://overkillhill.com)) is the public-facin
 
 PathScrib-R and its Flowpilot Scribbler lineage were earlier approaches to process-capture agent design — the same capture-first concern that now lives more precisely in the Capture plane of ReFolDec. They are acknowledged as provenance, not as current active tools.
 
-**Relationship to ReFolDec:** PathScrib-R is lineage. The patterns it explored — conversational capture, process narrative extraction, agent-assisted structuring — are formalized in ReFolDec's Capture and Structuring planes and in the Process Skills spec. The lineage is preserved as design history, not as a parallel system.
+**Relationship to ReFolDec:** PathScrib-R is lineage. The patterns it explored — conversational capture, process narrative extraction, agent-assisted structuring — are formalized in ReFolDec's Capture and Structuring planes, and the working tools for them are BPMN-for-Mermaid and its process skills. The lineage is preserved as design history, not as a parallel system.
 
 ---
 

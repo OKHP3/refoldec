@@ -10,7 +10,6 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Planned
 - Process Skills v1 schema
-- BPMN-for-Mermaid component specification
 - OverKill Hill public project page
 
 ---

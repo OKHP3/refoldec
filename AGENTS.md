@@ -80,7 +80,7 @@ docs/maturation-and-inversion.md  framework paper: method, examples, related wor
 semantic-class-registry/          human and machine registry definitions
 scripts/validate-registry.mjs     dependency-free registry validator
 tests/registry.test.mjs           Node test suite for registry rules
-notation/README.md                BPMN-for-Mermaid notation specification
+notation/README.md                where BPMN for Mermaid fits, with a link to its specification
 docs/                             concepts, glossary, diagramming stack, case study, technology inventory
 .agents/skills/                   local SKILL.md files and optional assets/scripts
 attached_assets/                  checked-in source prompts/reference material

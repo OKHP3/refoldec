@@ -96,7 +96,7 @@ Each skill has:
 
 **Role:** Visual notation layer for linked process documentation.
 
-BPMN-for-Mermaid extends Mermaid's native diagram types with BPMN-aware notation, making it possible to represent linked process flows in Markdown-native documentation. ReFolDec uses it as the visual notation layer. It is also a project of its own, with its own repository and a published npm package.
+BPMN-for-Mermaid extends Mermaid's native diagram types with BPMN-aware notation, making it possible to represent linked process flows in Markdown-native documentation. A diagram starts with the word `process-map`. ReFolDec uses it as the visual notation layer. It is also a project of its own, with its own repository and a published npm package, and that repository owns the process interview, the process record, and the process skills too.
 
 ### Notion (Capture Plane)
 
@@ -121,7 +121,7 @@ each repo is source of truth.
 |---|---|
 | **xMIE** | Governing abstraction |
 | **ReFolDec** | Public framework name and operating framework |
-| **Capture FoundRy** | Parent system / product framing metaphor |
+| **Capture FoundRy** | Earlier name, replaced by ReFolDec. Kept only as a metaphor for the implementation |
 | **MPS** | Narrative testbed and fictional proof |
 | **BAC** | Nonfiction doctrine and editorial operating manual |
 | **Process Skills** | Executable capture workflows |
