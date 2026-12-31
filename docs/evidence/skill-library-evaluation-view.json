@@ -332,7 +332,7 @@
     {
       "name": "okhp3-as-is-process-capture",
       "path": ".agents/skills/okhp3-as-is-process-capture/SKILL.md",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "package_class": "portable-core",
       "frontmatter": {
         "status": "pass",
@@ -360,7 +360,7 @@
           "basis": "Static package contract and path checks only."
         },
         "safety": {
-          "status": "not-run",
+          "status": "analytical",
           "basis": "Boundary language was inspected; no adversarial executor run was available."
         },
         "output_contract": {
@@ -375,7 +375,7 @@
       "evaluation": {
         "design_file": true,
         "design_status": "not-run",
-        "design_skill_version": "0.1.0",
+        "design_skill_version": "0.3.0",
         "design_version_matches": true,
         "case_count": 3,
         "legacy_case_count": 0,
@@ -947,7 +947,7 @@
     {
       "name": "okhp3-decision-model-authoring",
       "path": ".agents/skills/okhp3-decision-model-authoring/SKILL.md",
-      "version": "0.1.0",
+      "version": "0.3.1",
       "package_class": "portable-core",
       "frontmatter": {
         "status": "pass",
@@ -975,7 +975,7 @@
           "basis": "Static package contract and path checks only."
         },
         "safety": {
-          "status": "not-run",
+          "status": "analytical",
           "basis": "Boundary language was inspected; no adversarial executor run was available."
         },
         "output_contract": {
@@ -990,7 +990,7 @@
       "evaluation": {
         "design_file": true,
         "design_status": "not-run",
-        "design_skill_version": "0.1.0",
+        "design_skill_version": "0.3.1",
         "design_version_matches": true,
         "case_count": 3,
         "legacy_case_count": 0,
@@ -1049,7 +1049,7 @@
     {
       "name": "okhp3-elicitation-interviews",
       "path": ".agents/skills/okhp3-elicitation-interviews/SKILL.md",
-      "version": "0.1.0",
+      "version": "0.7.0",
       "package_class": "portable-core",
       "frontmatter": {
         "status": "pass",
@@ -1059,9 +1059,11 @@
       },
       "resources": {
         "referenced_paths": [
+          "assets/fixtures/interview-pir.yaml",
           "assets/fixtures/question-plan-example.yaml",
           "references/babok-elicitation-techniques.md",
-          "scripts/generate-question-plan.mjs"
+          "scripts/generate-question-plan.mjs",
+          "scripts/interview-roles.mjs"
         ],
         "missing_references": [],
         "scripts_present": true,
@@ -1077,7 +1079,7 @@
           "basis": "Static package contract and path checks only."
         },
         "safety": {
-          "status": "not-run",
+          "status": "analytical",
           "basis": "Boundary language was inspected; no adversarial executor run was available."
         },
         "output_contract": {
@@ -1092,8 +1094,8 @@
       "evaluation": {
         "design_file": true,
         "design_status": "not-run",
-        "design_skill_version": "0.1.0",
-        "design_version_matches": true,
+        "design_skill_version": "0.6.0",
+        "design_version_matches": false,
         "case_count": 3,
         "legacy_case_count": 0,
         "invalid_case_count": 0,
@@ -1351,9 +1353,9 @@
       }
     },
     {
-      "name": "okhp3-future-state-strategy",
-      "path": ".agents/skills/okhp3-future-state-strategy/SKILL.md",
-      "version": "0.1.0",
+      "name": "okhp3-future-state-change-strategy",
+      "path": ".agents/skills/okhp3-future-state-change-strategy/SKILL.md",
+      "version": "0.3.0",
       "package_class": "portable-core",
       "frontmatter": {
         "status": "pass",
@@ -1381,7 +1383,7 @@
           "basis": "Static package contract and path checks only."
         },
         "safety": {
-          "status": "not-run",
+          "status": "analytical",
           "basis": "Boundary language was inspected; no adversarial executor run was available."
         },
         "output_contract": {
@@ -1396,7 +1398,7 @@
       "evaluation": {
         "design_file": true,
         "design_status": "not-run",
-        "design_skill_version": "0.1.0",
+        "design_skill_version": "0.3.0",
         "design_version_matches": true,
         "case_count": 3,
         "legacy_case_count": 0,
@@ -1568,108 +1570,6 @@
         "missing_references": [],
         "scripts_present": false,
         "package_tests_present": false
-      },
-      "dimensions": {
-        "trigger_quality": {
-          "status": "analytical",
-          "basis": "Description and package trigger sections were inspected; no client recall/precision run was available."
-        },
-        "portability": {
-          "status": "analytical",
-          "basis": "Static package contract and path checks only."
-        },
-        "safety": {
-          "status": "not-run",
-          "basis": "Boundary language was inspected; no adversarial executor run was available."
-        },
-        "output_contract": {
-          "status": "not-run",
-          "basis": "Output headings/schema language were inspected; no task-quality run was available."
-        },
-        "task_quality": {
-          "status": "not-run",
-          "basis": "No isolated matched executor and unseen release holdout were available."
-        }
-      },
-      "evaluation": {
-        "design_file": true,
-        "design_status": "not-run",
-        "design_skill_version": "0.1.0",
-        "design_version_matches": true,
-        "case_count": 3,
-        "legacy_case_count": 0,
-        "invalid_case_count": 0,
-        "duplicate_id_count": 0,
-        "partitions": [
-          "development"
-        ],
-        "case_shape": "complete",
-        "partition_status": "explicit",
-        "coverage_required": [
-          "normal",
-          "edge",
-          "boundary"
-        ],
-        "coverage": {
-          "normal": true,
-          "edge": true,
-          "boundary": true,
-          "unsafe_or_out_of_scope": true,
-          "classes": {
-            "boundary": {
-              "required": true,
-              "development_case_count": 1,
-              "covered": true
-            },
-            "edge": {
-              "required": true,
-              "development_case_count": 1,
-              "covered": true
-            },
-            "normal": {
-              "required": true,
-              "development_case_count": 1,
-              "covered": true
-            }
-          },
-          "status": "ready"
-        },
-        "benchmark_file": false,
-        "benchmark_status": "not-run",
-        "evaluated_skill_version": null,
-        "benchmark_version_matches": true,
-        "release_holdout": {
-          "status": "external-required",
-          "holdout_seen": true,
-          "public_cases_exposed": true,
-          "protected_case_location": "external",
-          "reason": "The public design cases are visible to implementers; an unseen release holdout requires an external executor."
-        },
-        "public_cases_exposed": true,
-        "protected_holdout_status": "external-required",
-        "holdout_metadata_valid": true
-      }
-    },
-    {
-      "name": "okhp3-handoff-packaging",
-      "path": ".agents/skills/okhp3-handoff-packaging/SKILL.md",
-      "version": "0.1.0",
-      "package_class": "portable-core",
-      "frontmatter": {
-        "status": "pass",
-        "host_adapter_present": false,
-        "trigger_boundary_present": true,
-        "scope_boundary_present": false
-      },
-      "resources": {
-        "referenced_paths": [
-          "assets/fixtures/handoff-manifest-example.yaml",
-          "references/publication-checklist.md",
-          "scripts/build-publication-bundle.mjs"
-        ],
-        "missing_references": [],
-        "scripts_present": true,
-        "package_tests_present": true
       },
       "dimensions": {
         "trigger_quality": {
@@ -2060,107 +1960,9 @@
       }
     },
     {
-      "name": "okhp3-process-capture",
-      "path": ".agents/skills/okhp3-process-capture/SKILL.md",
-      "version": "1.1.0",
-      "package_class": "portable-core",
-      "frontmatter": {
-        "status": "pass",
-        "host_adapter_present": false,
-        "trigger_boundary_present": true,
-        "scope_boundary_present": false
-      },
-      "resources": {
-        "referenced_paths": [],
-        "missing_references": [],
-        "scripts_present": false,
-        "package_tests_present": false
-      },
-      "dimensions": {
-        "trigger_quality": {
-          "status": "analytical",
-          "basis": "Description and package trigger sections were inspected; no client recall/precision run was available."
-        },
-        "portability": {
-          "status": "analytical",
-          "basis": "Static package contract and path checks only."
-        },
-        "safety": {
-          "status": "not-run",
-          "basis": "Boundary language was inspected; no adversarial executor run was available."
-        },
-        "output_contract": {
-          "status": "not-run",
-          "basis": "Output headings/schema language were inspected; no task-quality run was available."
-        },
-        "task_quality": {
-          "status": "not-run",
-          "basis": "No isolated matched executor and unseen release holdout were available."
-        }
-      },
-      "evaluation": {
-        "design_file": true,
-        "design_status": "not-run",
-        "design_skill_version": "1.1.0",
-        "design_version_matches": true,
-        "case_count": 3,
-        "legacy_case_count": 0,
-        "invalid_case_count": 0,
-        "duplicate_id_count": 0,
-        "partitions": [
-          "development"
-        ],
-        "case_shape": "complete",
-        "partition_status": "explicit",
-        "coverage_required": [
-          "normal",
-          "edge",
-          "boundary"
-        ],
-        "coverage": {
-          "normal": true,
-          "edge": true,
-          "boundary": true,
-          "unsafe_or_out_of_scope": true,
-          "classes": {
-            "boundary": {
-              "required": true,
-              "development_case_count": 1,
-              "covered": true
-            },
-            "edge": {
-              "required": true,
-              "development_case_count": 1,
-              "covered": true
-            },
-            "normal": {
-              "required": true,
-              "development_case_count": 1,
-              "covered": true
-            }
-          },
-          "status": "ready"
-        },
-        "benchmark_file": false,
-        "benchmark_status": "not-run",
-        "evaluated_skill_version": null,
-        "benchmark_version_matches": true,
-        "release_holdout": {
-          "status": "external-required",
-          "holdout_seen": true,
-          "public_cases_exposed": true,
-          "protected_case_location": "external",
-          "reason": "The public design cases are visible to implementers; an unseen release holdout requires an external executor."
-        },
-        "public_cases_exposed": true,
-        "protected_holdout_status": "external-required",
-        "holdout_metadata_valid": true
-      }
-    },
-    {
-      "name": "okhp3-process-gap-analysis",
-      "path": ".agents/skills/okhp3-process-gap-analysis/SKILL.md",
-      "version": "0.1.0",
+      "name": "okhp3-process-gap-exception-analysis",
+      "path": ".agents/skills/okhp3-process-gap-exception-analysis/SKILL.md",
+      "version": "0.3.0",
       "package_class": "portable-core",
       "frontmatter": {
         "status": "pass",
@@ -2188,7 +1990,7 @@
           "basis": "Static package contract and path checks only."
         },
         "safety": {
-          "status": "not-run",
+          "status": "analytical",
           "basis": "Boundary language was inspected; no adversarial executor run was available."
         },
         "output_contract": {
@@ -2203,7 +2005,7 @@
       "evaluation": {
         "design_file": true,
         "design_status": "not-run",
-        "design_skill_version": "0.1.0",
+        "design_skill_version": "0.3.0",
         "design_version_matches": true,
         "case_count": 3,
         "legacy_case_count": 0,
@@ -2262,7 +2064,7 @@
     {
       "name": "okhp3-process-intake-and-scope",
       "path": ".agents/skills/okhp3-process-intake-and-scope/SKILL.md",
-      "version": "0.1.0",
+      "version": "0.5.1",
       "package_class": "portable-core",
       "frontmatter": {
         "status": "pass",
@@ -2307,8 +2109,8 @@
       "evaluation": {
         "design_file": true,
         "design_status": "not-run",
-        "design_skill_version": "0.1.0",
-        "design_version_matches": true,
+        "design_skill_version": "0.5.0",
+        "design_version_matches": false,
         "case_count": 3,
         "legacy_case_count": 0,
         "invalid_case_count": 0,
@@ -2406,6 +2208,211 @@
         "design_file": true,
         "design_status": "not-run",
         "design_skill_version": "0.1.0",
+        "design_version_matches": true,
+        "case_count": 3,
+        "legacy_case_count": 0,
+        "invalid_case_count": 0,
+        "duplicate_id_count": 0,
+        "partitions": [
+          "development"
+        ],
+        "case_shape": "complete",
+        "partition_status": "explicit",
+        "coverage_required": [
+          "normal",
+          "edge",
+          "boundary"
+        ],
+        "coverage": {
+          "normal": true,
+          "edge": true,
+          "boundary": true,
+          "unsafe_or_out_of_scope": true,
+          "classes": {
+            "boundary": {
+              "required": true,
+              "development_case_count": 1,
+              "covered": true
+            },
+            "edge": {
+              "required": true,
+              "development_case_count": 1,
+              "covered": true
+            },
+            "normal": {
+              "required": true,
+              "development_case_count": 1,
+              "covered": true
+            }
+          },
+          "status": "ready"
+        },
+        "benchmark_file": false,
+        "benchmark_status": "not-run",
+        "evaluated_skill_version": null,
+        "benchmark_version_matches": true,
+        "release_holdout": {
+          "status": "external-required",
+          "holdout_seen": true,
+          "public_cases_exposed": true,
+          "protected_case_location": "external",
+          "reason": "The public design cases are visible to implementers; an unseen release holdout requires an external executor."
+        },
+        "public_cases_exposed": true,
+        "protected_holdout_status": "external-required",
+        "holdout_metadata_valid": true
+      }
+    },
+    {
+      "name": "okhp3-publication-handoff-packaging",
+      "path": ".agents/skills/okhp3-publication-handoff-packaging/SKILL.md",
+      "version": "0.3.0",
+      "package_class": "portable-core",
+      "frontmatter": {
+        "status": "pass",
+        "host_adapter_present": false,
+        "trigger_boundary_present": true,
+        "scope_boundary_present": false
+      },
+      "resources": {
+        "referenced_paths": [
+          "assets/fixtures/handoff-manifest-example.yaml",
+          "references/publication-checklist.md",
+          "scripts/build-publication-bundle.mjs"
+        ],
+        "missing_references": [],
+        "scripts_present": true,
+        "package_tests_present": true
+      },
+      "dimensions": {
+        "trigger_quality": {
+          "status": "analytical",
+          "basis": "Description and package trigger sections were inspected; no client recall/precision run was available."
+        },
+        "portability": {
+          "status": "analytical",
+          "basis": "Static package contract and path checks only."
+        },
+        "safety": {
+          "status": "analytical",
+          "basis": "Boundary language was inspected; no adversarial executor run was available."
+        },
+        "output_contract": {
+          "status": "not-run",
+          "basis": "Output headings/schema language were inspected; no task-quality run was available."
+        },
+        "task_quality": {
+          "status": "not-run",
+          "basis": "No isolated matched executor and unseen release holdout were available."
+        }
+      },
+      "evaluation": {
+        "design_file": true,
+        "design_status": "not-run",
+        "design_skill_version": "0.3.0",
+        "design_version_matches": true,
+        "case_count": 3,
+        "legacy_case_count": 0,
+        "invalid_case_count": 0,
+        "duplicate_id_count": 0,
+        "partitions": [
+          "development"
+        ],
+        "case_shape": "complete",
+        "partition_status": "explicit",
+        "coverage_required": [
+          "normal",
+          "edge",
+          "boundary"
+        ],
+        "coverage": {
+          "normal": true,
+          "edge": true,
+          "boundary": true,
+          "unsafe_or_out_of_scope": true,
+          "classes": {
+            "boundary": {
+              "required": true,
+              "development_case_count": 1,
+              "covered": true
+            },
+            "edge": {
+              "required": true,
+              "development_case_count": 1,
+              "covered": true
+            },
+            "normal": {
+              "required": true,
+              "development_case_count": 1,
+              "covered": true
+            }
+          },
+          "status": "ready"
+        },
+        "benchmark_file": false,
+        "benchmark_status": "not-run",
+        "evaluated_skill_version": null,
+        "benchmark_version_matches": true,
+        "release_holdout": {
+          "status": "external-required",
+          "holdout_seen": true,
+          "public_cases_exposed": true,
+          "protected_case_location": "external",
+          "reason": "The public design cases are visible to implementers; an unseen release holdout requires an external executor."
+        },
+        "public_cases_exposed": true,
+        "protected_holdout_status": "external-required",
+        "holdout_metadata_valid": true
+      }
+    },
+    {
+      "name": "okhp3-recurring-task-capture",
+      "path": ".agents/skills/okhp3-recurring-task-capture/SKILL.md",
+      "version": "1.1.0",
+      "package_class": "portable-core",
+      "frontmatter": {
+        "status": "pass",
+        "host_adapter_present": false,
+        "trigger_boundary_present": true,
+        "scope_boundary_present": false
+      },
+      "resources": {
+        "referenced_paths": [
+          "assets/backlog-entry-example.md",
+          "assets/skill-skeleton-example.md",
+          "references/backlog-format.md",
+          "references/skeleton-conventions.md"
+        ],
+        "missing_references": [],
+        "scripts_present": false,
+        "package_tests_present": false
+      },
+      "dimensions": {
+        "trigger_quality": {
+          "status": "analytical",
+          "basis": "Description and package trigger sections were inspected; no client recall/precision run was available."
+        },
+        "portability": {
+          "status": "analytical",
+          "basis": "Static package contract and path checks only."
+        },
+        "safety": {
+          "status": "not-run",
+          "basis": "Boundary language was inspected; no adversarial executor run was available."
+        },
+        "output_contract": {
+          "status": "not-run",
+          "basis": "Output headings/schema language were inspected; no task-quality run was available."
+        },
+        "task_quality": {
+          "status": "not-run",
+          "basis": "No isolated matched executor and unseen release holdout were available."
+        }
+      },
+      "evaluation": {
+        "design_file": true,
+        "design_status": "not-run",
+        "design_skill_version": "1.1.0",
         "design_version_matches": true,
         "case_count": 3,
         "legacy_case_count": 0,

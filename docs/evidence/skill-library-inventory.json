@@ -38,7 +38,7 @@
     "protectedHoldoutPackageCount": 0,
     "holdoutMetadataInvalidPackageCount": 0,
     "minimumShapePackageCount": 36,
-    "packageLocalTestCount": 11,
+    "packageLocalTestCount": 12,
     "benchmarkStatusCounts": {
       "live": 1,
       "not-run": 39
@@ -163,9 +163,9 @@
     },
     {
       "name": "okhp3-as-is-process-capture",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "hasScopeSection": false,
-      "hasValidationLoopSignal": false,
+      "hasValidationLoopSignal": true,
       "evaluation": {
         "filePresent": true,
         "caseCount": 3,
@@ -197,7 +197,7 @@
       "benchmarkStatus": "not-run",
       "resourceCounts": {
         "references": 1,
-        "scripts": 1,
+        "scripts": 3,
         "tests": 1
       }
     },
@@ -403,7 +403,7 @@
     },
     {
       "name": "okhp3-decision-model-authoring",
-      "version": "0.1.0",
+      "version": "0.3.1",
       "hasScopeSection": false,
       "hasValidationLoopSignal": true,
       "evaluation": {
@@ -437,13 +437,13 @@
       "benchmarkStatus": "not-run",
       "resourceCounts": {
         "references": 1,
-        "scripts": 1,
+        "scripts": 3,
         "tests": 1
       }
     },
     {
       "name": "okhp3-elicitation-interviews",
-      "version": "0.1.0",
+      "version": "0.7.0",
       "hasScopeSection": false,
       "hasValidationLoopSignal": true,
       "evaluation": {
@@ -476,9 +476,9 @@
       },
       "benchmarkStatus": "not-run",
       "resourceCounts": {
-        "references": 1,
-        "scripts": 1,
-        "tests": 1
+        "references": 3,
+        "scripts": 4,
+        "tests": 3
       }
     },
     {
@@ -562,8 +562,8 @@
       }
     },
     {
-      "name": "okhp3-future-state-strategy",
-      "version": "0.1.0",
+      "name": "okhp3-future-state-change-strategy",
+      "version": "0.3.0",
       "hasScopeSection": true,
       "hasValidationLoopSignal": true,
       "evaluation": {
@@ -597,7 +597,7 @@
       "benchmarkStatus": "not-run",
       "resourceCounts": {
         "references": 1,
-        "scripts": 1,
+        "scripts": 3,
         "tests": 1
       }
     },
@@ -679,46 +679,6 @@
         "references": 0,
         "scripts": 0,
         "tests": 0
-      }
-    },
-    {
-      "name": "okhp3-handoff-packaging",
-      "version": "0.1.0",
-      "hasScopeSection": false,
-      "hasValidationLoopSignal": false,
-      "evaluation": {
-        "filePresent": true,
-        "caseCount": 3,
-        "completeCaseCount": 3,
-        "legacyCaseCount": 0,
-        "invalidCaseCount": 0,
-        "duplicateIdCount": 0,
-        "partitions": [
-          "development"
-        ],
-        "developmentCaseCount": 3,
-        "holdoutCaseCount": 0,
-        "coverageRequired": [
-          "normal",
-          "edge",
-          "boundary"
-        ],
-        "coverageCounts": {
-          "normal": 1,
-          "edge": 1,
-          "boundary": 1
-        },
-        "publicCasesExposed": true,
-        "protectedHoldoutStatus": "external-required",
-        "releaseHoldoutStatus": "external-required",
-        "holdoutMetadataValid": true,
-        "coverage": "release-ready-design"
-      },
-      "benchmarkStatus": "not-run",
-      "resourceCounts": {
-        "references": 1,
-        "scripts": 1,
-        "tests": 1
       }
     },
     {
@@ -842,88 +802,8 @@
       }
     },
     {
-      "name": "okhp3-process-capture",
-      "version": "1.1.0",
-      "hasScopeSection": false,
-      "hasValidationLoopSignal": false,
-      "evaluation": {
-        "filePresent": true,
-        "caseCount": 3,
-        "completeCaseCount": 3,
-        "legacyCaseCount": 0,
-        "invalidCaseCount": 0,
-        "duplicateIdCount": 0,
-        "partitions": [
-          "development"
-        ],
-        "developmentCaseCount": 3,
-        "holdoutCaseCount": 0,
-        "coverageRequired": [
-          "normal",
-          "edge",
-          "boundary"
-        ],
-        "coverageCounts": {
-          "normal": 1,
-          "edge": 1,
-          "boundary": 1
-        },
-        "publicCasesExposed": true,
-        "protectedHoldoutStatus": "external-required",
-        "releaseHoldoutStatus": "external-required",
-        "holdoutMetadataValid": true,
-        "coverage": "release-ready-design"
-      },
-      "benchmarkStatus": "not-run",
-      "resourceCounts": {
-        "references": 0,
-        "scripts": 0,
-        "tests": 0
-      }
-    },
-    {
-      "name": "okhp3-process-gap-analysis",
-      "version": "0.1.0",
-      "hasScopeSection": false,
-      "hasValidationLoopSignal": false,
-      "evaluation": {
-        "filePresent": true,
-        "caseCount": 3,
-        "completeCaseCount": 3,
-        "legacyCaseCount": 0,
-        "invalidCaseCount": 0,
-        "duplicateIdCount": 0,
-        "partitions": [
-          "development"
-        ],
-        "developmentCaseCount": 3,
-        "holdoutCaseCount": 0,
-        "coverageRequired": [
-          "normal",
-          "edge",
-          "boundary"
-        ],
-        "coverageCounts": {
-          "normal": 1,
-          "edge": 1,
-          "boundary": 1
-        },
-        "publicCasesExposed": true,
-        "protectedHoldoutStatus": "external-required",
-        "releaseHoldoutStatus": "external-required",
-        "holdoutMetadataValid": true,
-        "coverage": "release-ready-design"
-      },
-      "benchmarkStatus": "not-run",
-      "resourceCounts": {
-        "references": 1,
-        "scripts": 1,
-        "tests": 1
-      }
-    },
-    {
-      "name": "okhp3-process-intake-and-scope",
-      "version": "0.1.0",
+      "name": "okhp3-process-gap-exception-analysis",
+      "version": "0.3.0",
       "hasScopeSection": false,
       "hasValidationLoopSignal": true,
       "evaluation": {
@@ -957,8 +837,48 @@
       "benchmarkStatus": "not-run",
       "resourceCounts": {
         "references": 1,
-        "scripts": 4,
+        "scripts": 3,
         "tests": 1
+      }
+    },
+    {
+      "name": "okhp3-process-intake-and-scope",
+      "version": "0.5.1",
+      "hasScopeSection": false,
+      "hasValidationLoopSignal": true,
+      "evaluation": {
+        "filePresent": true,
+        "caseCount": 3,
+        "completeCaseCount": 3,
+        "legacyCaseCount": 0,
+        "invalidCaseCount": 0,
+        "duplicateIdCount": 0,
+        "partitions": [
+          "development"
+        ],
+        "developmentCaseCount": 3,
+        "holdoutCaseCount": 0,
+        "coverageRequired": [
+          "normal",
+          "edge",
+          "boundary"
+        ],
+        "coverageCounts": {
+          "normal": 1,
+          "edge": 1,
+          "boundary": 1
+        },
+        "publicCasesExposed": true,
+        "protectedHoldoutStatus": "external-required",
+        "releaseHoldoutStatus": "external-required",
+        "holdoutMetadataValid": true,
+        "coverage": "release-ready-design"
+      },
+      "benchmarkStatus": "not-run",
+      "resourceCounts": {
+        "references": 2,
+        "scripts": 5,
+        "tests": 2
       }
     },
     {
@@ -999,6 +919,86 @@
         "references": 0,
         "scripts": 0,
         "tests": 0
+      }
+    },
+    {
+      "name": "okhp3-publication-handoff-packaging",
+      "version": "0.3.0",
+      "hasScopeSection": false,
+      "hasValidationLoopSignal": true,
+      "evaluation": {
+        "filePresent": true,
+        "caseCount": 3,
+        "completeCaseCount": 3,
+        "legacyCaseCount": 0,
+        "invalidCaseCount": 0,
+        "duplicateIdCount": 0,
+        "partitions": [
+          "development"
+        ],
+        "developmentCaseCount": 3,
+        "holdoutCaseCount": 0,
+        "coverageRequired": [
+          "normal",
+          "edge",
+          "boundary"
+        ],
+        "coverageCounts": {
+          "normal": 1,
+          "edge": 1,
+          "boundary": 1
+        },
+        "publicCasesExposed": true,
+        "protectedHoldoutStatus": "external-required",
+        "releaseHoldoutStatus": "external-required",
+        "holdoutMetadataValid": true,
+        "coverage": "release-ready-design"
+      },
+      "benchmarkStatus": "not-run",
+      "resourceCounts": {
+        "references": 1,
+        "scripts": 4,
+        "tests": 1
+      }
+    },
+    {
+      "name": "okhp3-recurring-task-capture",
+      "version": "1.1.0",
+      "hasScopeSection": false,
+      "hasValidationLoopSignal": false,
+      "evaluation": {
+        "filePresent": true,
+        "caseCount": 3,
+        "completeCaseCount": 3,
+        "legacyCaseCount": 0,
+        "invalidCaseCount": 0,
+        "duplicateIdCount": 0,
+        "partitions": [
+          "development"
+        ],
+        "developmentCaseCount": 3,
+        "holdoutCaseCount": 0,
+        "coverageRequired": [
+          "normal",
+          "edge",
+          "boundary"
+        ],
+        "coverageCounts": {
+          "normal": 1,
+          "edge": 1,
+          "boundary": 1
+        },
+        "publicCasesExposed": true,
+        "protectedHoldoutStatus": "external-required",
+        "releaseHoldoutStatus": "external-required",
+        "holdoutMetadataValid": true,
+        "coverage": "release-ready-design"
+      },
+      "benchmarkStatus": "not-run",
+      "resourceCounts": {
+        "references": 2,
+        "scripts": 0,
+        "tests": 1
       }
     },
     {
