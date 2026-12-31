@@ -34,6 +34,7 @@ const ALLOWED_PALETTE_TOKENS = new Set([
   'boundary',
   'alert',
   'success',
+  'question',
 ]);
 
 const ALLOWED_FAMILIES = new Set(['architecture', 'process']);
@@ -87,6 +88,11 @@ describe('semantic-classes.json — allowed values', () => {
         `entry (${entry.id}) has invalid family "${entry.family}" — allowed: ${[...ALLOWED_FAMILIES].join(', ')}`
       );
     }
+  });
+
+  it('only the alert roles use the alert token', () => {
+    const ids = registry.filter((e) => e.classDefPattern.includes('alert') || e.paletteToken === 'alert').map((e) => e.id);
+    assert.deepEqual(ids, ['alert', 'alert']);
   });
 
   it('every paletteToken is from the allowed set', () => {

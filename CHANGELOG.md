@@ -13,6 +13,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - BPMN-for-Mermaid component specification
 - OverKill Hill public project page
 
+### Changed
+- Registry 2.0.0: the `question` role has a palette token of its own, `question`. It used to share `alert`, so an open question looked like a failure. Projects that copy the registry need the new copy and a color for the token. Role names did not change. See ADR-0005.
+
+### Fixed
+- ADR-0002 said that a missing color token renders with a fallback color. Mermaid refuses the unresolved pattern, and the diagram does not draw.
+- `SEMANTIC-CLASSES.md` and `ECOSYSTEM.md` said that `bpmn-beta` applies role classes to nodes. It uses keywords instead and refuses role classes.
+
 ---
 
 ## [0.3.0] - 2026-12-28

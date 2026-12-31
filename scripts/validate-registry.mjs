@@ -34,6 +34,7 @@ const ALLOWED_PALETTE_TOKENS = new Set([
   'boundary',
   'alert',
   'success',
+  'question',
 ]);
 
 const ALLOWED_FAMILIES = new Set(['architecture', 'process']);

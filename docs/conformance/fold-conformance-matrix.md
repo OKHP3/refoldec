@@ -163,7 +163,7 @@ The source-of-truth versions are:
 |---|---|
 | `FOLD-CONTRACT.md` | `1.0.0` |
 | `fixture.json` schema | `1.1` |
-| Semantic class registry | `1.0.0` |
+| Semantic class registry | `2.0.0` |
 | `SCOPE-FIREWALL.md` | `1.0.0` |
 
 Any change to canonical representations, vocabulary, invariants, legal or
