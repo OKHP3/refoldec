@@ -35,7 +35,7 @@ When you contribute, you agree that your work goes out under the same license as
 | Area | What's welcome |
 |---|---|
 | **Process Skills** | New skill specs, improvements to existing specs |
-| **BPMN-for-Mermaid** | Notation improvements, rendering fixes, new node types |
+| **BPMN-for-Mermaid** | How the notation fits the fold contract. Take syntax, rendering, and new elements to [its own repository](https://github.com/OKHP3/mermaid-diagram-bpmn) |
 | **Schema** | Frontmatter improvements, property schema refinements |
 | **Documentation** | Clarifications, examples, usage guides |
 | **Architecture** | Architecture discussions via Issues before PRs |

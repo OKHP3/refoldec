@@ -1,6 +1,6 @@
 # Glossary
 
-Canonical term definitions for the ReFolDec framework and the OKHP³ Visual Language Stack.
+Canonical term definitions for the ReFolDec framework, the engines that came from writing, and the OKHP³ Visual Language Stack.
 
 Terms are listed alphabetically within sections. Where a term has a short form and a long form, both are listed.
 
@@ -12,6 +12,8 @@ Terms are listed alphabetically within sections. Where a term has a short form a
 **Full form:** Recursively Folding Codec
 
 The public framework name for the OKHP³ recursive transformation system. ReFolDec is not a tool or a product — it is the meta-theory and transformation grammar that governs how ideas move between representations without losing semantic continuity.
+
+It applies to stories and other writing as much as to processes, diagrams, and agent skills. The [family map](../ECOSYSTEM.md#the-family-map) shows both families of projects that use it.
 
 Supersedes `Capture FoundRy` as the public framework name. (Capture FoundRy remains a useful descriptive metaphor for the implementation.)
 
@@ -33,6 +35,18 @@ An analyst turns a process narrative into source notation (`Documentation → Co
 xIE recovers parts and patterns from a finished work. The fold table marks this direction with ↑.
 
 The analyst reconstructs equivalent source from the drawing (`Diagram → Code`, F04), then explains the source in prose (`Code → Documentation`, F02). Both steps are unfolds.
+
+---
+
+### cME and cIE (concept)
+The engine pair for ideas. **cME** grows a loose idea into a structured concept. **cIE** takes an accepted concept apart, or turns it over to make a new one. Older documents write CME and CIE.
+
+---
+
+### pME and pIE (prose)
+The engine pair for writing. **pME** was the first engine of all, and it grows a concept or a rough draft into finished text. **pIE** breaks finished text back into raw material for a new draft. Older documents write PME and PIE.
+
+Both pairs are special cases of xME and xIE. Their steps are in [Maturation and Inversion](./maturation-and-inversion.md). They work on material that the fold contract doesn't cover, so they add no canonical form and no legal fold.
 
 ---
 
@@ -120,7 +134,9 @@ See [`.agents/skills/README.md`](../.agents/skills/README.md) for the schema.
 ---
 
 ### BPMN-for-Mermaid
-The process-structure and notation component of the ReFolDec Visual plane. Extends Mermaid's native diagram types with BPMN-aware notation — swim lanes, gateways, events, task nodes — in a Markdown-native DSL.
+The process-structure and notation component of the ReFolDec Visual plane. Extends Mermaid's native diagram types with BPMN-aware notation — swim lanes, gateways, events, task nodes — in a Markdown-native DSL. A diagram starts with the word `process-map`, which was `bpmn-beta` before version 0.4.0.
+
+It is also a project of its own, with its own repository and a published npm package. The contracts call this organ `bpmn-beta`.
 
 BPMN-for-Mermaid governs *what* a diagram depicts (structure, relationships, flow). It does not govern *how* a diagram looks (styling, color, renderer settings — those are Mermaid Theme Builder's concern).
 
