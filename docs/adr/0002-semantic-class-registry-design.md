@@ -53,7 +53,7 @@ A test suite (`tests/registry.test.mjs`) runs with the Node built-in test runner
 
 ### Risks
 
-- CSS custom property names (`--token-…`) must be defined in the consuming theme; if a theme does not define them, diagrams render with fallback colors. This is documented in `SCOPE-FIREWALL.md`.
+- CSS custom property names (`--token-…`) must be defined in the consuming theme and must be replaced with real colors before the text reaches Mermaid. Corrected on December 31, 2026: this record used to say that a missing token renders with a fallback color. It does not. Mermaid 11.12.2 and 13.0.0 refuse the parenthesis in `var(`, and the diagram does not draw.
 
 ## References
 

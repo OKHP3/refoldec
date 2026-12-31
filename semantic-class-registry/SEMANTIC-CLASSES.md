@@ -9,7 +9,7 @@
 ## Registry identity and parity
 
 - **Registry ID:** `refoldec-semantic-class-registry`
-- **Registry version:** `1.0.0`
+- **Registry version:** `2.0.0` ([ADR-0005](../docs/adr/0005-question-palette-token.md))
 
 Downstream organs MUST vendor the machine JSON without changing it and record
 the registry version they checked. A parity check compares every row by the
@@ -55,6 +55,7 @@ The complete set of abstract tokens an organ may bind to concrete color values:
 | `neutral` | Default structural elements — steps, channels, data, control flow |
 | `boundary` | Scope and boundary markers — external systems, containers, scope edges |
 | `alert` | Warning, error, or escalation — critical conditions, exception paths |
+| `question` | Open question or unknown. Kept apart from `alert`, so that a question never looks like a failure |
 | `success` | Positive completion state — reserved for use by organs as needed |
 
 No other token values are permitted. The validator enforces this.
@@ -92,6 +93,10 @@ Registry:   fill:var(--token-primary),stroke:var(--token-primary-stroke),color:v
 Resolved:   fill:<bound-fill>,stroke:<bound-stroke>,color:<bound-foreground>   ← organ's job, not the registry's
 ```
 
+**These patterns are not Mermaid code.** Mermaid refuses the parenthesis in `var(`, so a flowchart with an unresolved
+pattern stops with a parse error. Nothing falls back to a default color. Replace every token before the text reaches
+Mermaid. Tested with Mermaid 11.12.2 and 13.0.0.
+
 ---
 
 ## Architecture family
@@ -109,7 +114,7 @@ Roles for system and component architecture diagrams.
 | `control` | Control flow, orchestration, or routing logic | `neutral` | diamond | `{text}` |
 | `boundary` | Scope or system boundary marker | `boundary` | rectangle | `[text]` |
 | `log` | Audit trail, log output, or immutable record | `neutral` | parallelogram | `[/text/]` |
-| `question` | Open question, unknown, or decision-pending node | `alert` | diamond | `{text}` |
+| `question` | Open question, unknown, or decision-pending node | `question` | diamond | `{text}` |
 | `scope` | Scope container or logical grouping | `boundary` | rectangle | `[text]` |
 | `alert` | Warning, error, or critical condition | `alert` | stadium | `([text])` |
 
@@ -125,7 +130,7 @@ classDef external  fill:var(--token-boundary),stroke:var(--token-boundary-stroke
 classDef control   fill:var(--token-neutral),stroke:var(--token-neutral-stroke),stroke-width:1px,color:var(--token-on-neutral)
 classDef boundary  fill:var(--token-boundary),stroke:var(--token-boundary-stroke),stroke-width:1px,stroke-dasharray:4 2,color:var(--token-on-boundary)
 classDef log       fill:var(--token-neutral),stroke:var(--token-neutral-stroke),stroke-width:1px,color:var(--token-on-neutral)
-classDef question  fill:var(--token-alert),stroke:var(--token-alert-stroke),stroke-width:2px,color:var(--token-on-alert)
+classDef question  fill:var(--token-question),stroke:var(--token-question-stroke),stroke-width:2px,color:var(--token-on-question)
 classDef scope     fill:var(--token-boundary),stroke:var(--token-boundary-stroke),stroke-width:1px,stroke-dasharray:4 2,color:var(--token-on-boundary)
 classDef alert     fill:var(--token-alert),stroke:var(--token-alert-stroke),stroke-width:2px,color:var(--token-on-alert)
 ```
@@ -186,7 +191,7 @@ These are separate entries in the JSON (`"family": "architecture"` vs `"family":
 Reads `paletteToken` and `classDefPattern`. Binds `var(--token-*)` references to concrete color values for a given renderer context. Does not modify role definitions.
 
 **bpmn-beta (Structural fold):**
-Reads `id`, `family`, `shape`, and Mermaid shape syntax. Applies `classDefPattern` to diagram nodes. Does not invent new roles.
+Shares the meaning of the process roles and expresses it with its own keywords, such as `task:user`, `xor`, and `end:error`. The keyword sets the shape. It does not apply role classes or `classDefPattern`: the parser refuses `classDef`, `class`, `style`, and `:::name`. The [role map](https://github.com/OKHP3/mermaid-diagram-bpmn/blob/main/docs/mermaid-diagram-roles-render-rules-mapped-bpmn-beta-keywords.md#ten-process-roles-in-bpmn-beta) lists the keyword for each role. Does not invent new roles.
 
 **skillz (Automation fold):**
 References role names in SKILL.md inputs/outputs when describing what a fold produces. Does not define new roles.

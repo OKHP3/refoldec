@@ -152,7 +152,7 @@ Specifically:
 
 - **mermaid-theme-builder** reads the semantic-class registry to know the canonical roles and abstract tokens. It binds those tokens to concrete palette values (color, weight, dash) for a given renderer context. It does not invent new roles or redefine existing tokens.
 
-- **bpmn-beta** reads the semantic-class registry to apply role classes to diagram nodes. It uses the ReFolDec fold vocabulary when describing its transformation inputs and outputs. It does not define new fold directions.
+- **bpmn-beta** shares the meaning of the process roles and expresses it with its own keywords. It does not apply role classes to nodes, because its parser refuses them. It uses the ReFolDec fold vocabulary when describing its transformation inputs and outputs. It does not define new fold directions.
 
 - **skillz** reads the fold vocabulary to describe what its packaged skills transform. A SKILL.md produced by skillz describes a fold or unfold as defined in `FOLD-CONTRACT.md`. It does not invent new canonical representations.
 

@@ -14,6 +14,7 @@ ADRs capture why significant decisions were made — context, options considered
 | [0002](0002-semantic-class-registry-design.md) | Semantic class registry — token-variable contract | Accepted | 2026-06-20 |
 | [0003](0003-skills-under-agents-skills.md) | Process Skills located under `.agents/skills/` | Accepted | 2026-07-01 |
 | [0004](0004-no-runtime-in-repo.md) | No codec runtime or fold orchestrator in this repository | Accepted | 2026-06-20 |
+| [0005](0005-question-palette-token.md) | A palette token of its own for `question` | Accepted | 2026-12-31 |
 
 ---
 

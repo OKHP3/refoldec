@@ -124,7 +124,7 @@ Use the existing naming conventions: uppercase contract/spec files, lowercase ke
 For registry changes:
 
 - Treat `semantic-class-registry/semantic-classes.json` as the machine source of truth and keep `SEMANTIC-CLASSES.md` aligned.
-- Use only the allowed abstract palette tokens: `primary`, `secondary`, `accent`, `accent-alt`, `neutral`, `boundary`, `alert`, `success`.
+- Use only the allowed abstract palette tokens: `primary`, `secondary`, `accent`, `accent-alt`, `neutral`, `boundary`, `alert`, `success`, `question`.
 - The `(id, family)` pair is unique; `data`, `control`, and `alert` may intentionally occur in both families.
 - Run both registry commands above after editing the JSON.
 
